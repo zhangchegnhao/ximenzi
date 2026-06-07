@@ -76,7 +76,6 @@
 .\output\sys_pt100.o: ..\Driver\Components\gd25qxx\gd25qxx.h
 .\output\sys_pt100.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\sys_pt100.o: ..\Driver\Components\gd30ad3344\gd30ad3344.h
-.\output\sys_pt100.o: ..\Function\APP\led_app.h
 .\output\sys_pt100.o: ..\Function\APP\adc_app.h
 .\output\sys_pt100.o: ..\Function\APP\oled_app.h
 .\output\sys_pt100.o: ..\Function\APP\usart_app.h

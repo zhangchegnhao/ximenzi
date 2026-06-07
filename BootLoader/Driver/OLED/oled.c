@@ -1,8 +1,3 @@
-﻿/*
-this library is a 0.91'OLED(ssd1306) driver
-*/
-
-
 #include "oled.h"
 #include "oledfont.h"
 #include "gd32f4xx_i2c.h"

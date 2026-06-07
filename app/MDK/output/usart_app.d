@@ -74,7 +74,6 @@
 .\output\usart_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\usart_app.o: ..\Driver\Components\gd30ad3344\gd30ad3344.h
 .\output\usart_app.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
-.\output\usart_app.o: ..\Function\APP\led_app.h
 .\output\usart_app.o: ..\Function\APP\adc_app.h
 .\output\usart_app.o: ..\Function\APP\oled_app.h
 .\output\usart_app.o: ..\Function\APP\usart_app.h

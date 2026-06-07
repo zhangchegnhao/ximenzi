@@ -29,7 +29,6 @@ int main(void)
 #endif /* __FIRMWARE_VERSION_DEFINE */
 
     bsp_led_init();
-    bsp_btn_init();
     bsp_oled_init();
     bsp_gd25qxx_init();
     bsp_usart_all_init();

@@ -6,7 +6,7 @@
 [Found keyword]: ----------Execution Region----------
 [name]:  ER_IROM1 
 [Exec base]: 0x8011000
-[Size]: 0x90a8
+[Size]: 0x8f3c
 [Max]: 0x20000
 [Found keyword]: ----------Execution Region----------
 [name]:  RW_IRAM1 
@@ -17,7 +17,7 @@
   RW_IRAM1 :0x20000000
   192.00 KB :|¡ö¡ö¡ö¡ö________________|   23.91 % (   45.91 KB /   192.00 KB) [149592 B]
   ER_IROM1 :0x8011000
-  128.00 KB :|¡ö¡ö¡ö¡ö¡ö_______________|   28.25 % (   36.16 KB /   128.00 KB) [94040 B]
+  128.00 KB :|¡ö¡ö¡ö¡ö¡ö_______________|   27.98 % (   35.81 KB /   128.00 KB) [94404 B]
 [export csv]: ./McuSTUDIO_F470VET6_sort_by_flash.csv
 [export csv]: ./McuSTUDIO_F470VET6_sort_by_ram.csv
 [export xlsx]: McuSTUDIO_F470VET6_analysis.xlsx

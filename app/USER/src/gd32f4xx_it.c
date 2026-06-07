@@ -228,10 +228,6 @@ void EXTI0_IRQHandler(void)
     }
 }
 
-void SDIO_IRQHandler(void)
-{
-}
-
 /*!
     \brief    this function handles SysTick exception
     \param[in]  none

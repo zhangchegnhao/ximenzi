@@ -9,7 +9,6 @@
 #define MCU_CIMC_GD32F470VET6_H
 
 #include "gd32f4xx.h"
-#include "gd32f4xx_sdio.h"
 #include "gd32f4xx_dma.h"
 #include "systick.h"
 
@@ -17,7 +16,6 @@
 #include "gd25qxx.h"
 #include "gd30ad3344.h"
 
-#include "led_app.h"
 #include "adc_app.h"
 #include "oled_app.h"
 #include "usart_app.h"
@@ -40,20 +38,12 @@ extern "C" {
 /* LED IO map
  * LED1 -> PD8
  * LED2 -> PD9
- * LED3 -> PD10
- * LED4 -> PD11
- * LED5 -> PD12
- * LED6 -> PD13
  */
 #define LED_PORT        GPIOD
 #define LED_CLK_PORT    RCU_GPIOD
 
 #define LED1_PIN        GPIO_PIN_8     /* PD8  */
 #define LED2_PIN        GPIO_PIN_9     /* PD9  */
-#define LED3_PIN        GPIO_PIN_10    /* PD10 */
-#define LED4_PIN        GPIO_PIN_11    /* PD11 */
-#define LED5_PIN        GPIO_PIN_12    /* PD12 */
-#define LED6_PIN        GPIO_PIN_13    /* PD13 */
 
 /* LED active level config: 1 = active-high, 0 = active-low */
 #define LED_ACTIVE_HIGH 1
@@ -66,71 +56,34 @@ extern "C" {
 
 #define LED1_SET(x)     do { LED_WRITE(LED1_PIN, (x)); } while(0)
 #define LED2_SET(x)     do { LED_WRITE(LED2_PIN, (x)); } while(0)
-#define LED3_SET(x)     do { LED_WRITE(LED3_PIN, (x)); } while(0)
-#define LED4_SET(x)     do { LED_WRITE(LED4_PIN, (x)); } while(0)
-#define LED5_SET(x)     do { LED_WRITE(LED5_PIN, (x)); } while(0)
-#define LED6_SET(x)     do { LED_WRITE(LED6_PIN, (x)); } while(0)
 
 #define LED1_TOGGLE     do { GPIO_TG(LED_PORT) = LED1_PIN; } while(0)
 #define LED2_TOGGLE     do { GPIO_TG(LED_PORT) = LED2_PIN; } while(0)
-#define LED3_TOGGLE     do { GPIO_TG(LED_PORT) = LED3_PIN; } while(0)
-#define LED4_TOGGLE     do { GPIO_TG(LED_PORT) = LED4_PIN; } while(0)
-#define LED5_TOGGLE     do { GPIO_TG(LED_PORT) = LED5_PIN; } while(0)
-#define LED6_TOGGLE     do { GPIO_TG(LED_PORT) = LED6_PIN; } while(0)
 
 #define LED1_ON         do { LED_WRITE(LED1_PIN, 1); } while(0)
 #define LED2_ON         do { LED_WRITE(LED2_PIN, 1); } while(0)
-#define LED3_ON         do { LED_WRITE(LED3_PIN, 1); } while(0)
-#define LED4_ON         do { LED_WRITE(LED4_PIN, 1); } while(0)
-#define LED5_ON         do { LED_WRITE(LED5_PIN, 1); } while(0)
-#define LED6_ON         do { LED_WRITE(LED6_PIN, 1); } while(0)
 
 #define LED1_OFF        do { LED_WRITE(LED1_PIN, 0); } while(0)
 #define LED2_OFF        do { LED_WRITE(LED2_PIN, 0); } while(0)
-#define LED3_OFF        do { LED_WRITE(LED3_PIN, 0); } while(0)
-#define LED4_OFF        do { LED_WRITE(LED4_PIN, 0); } while(0)
-#define LED5_OFF        do { LED_WRITE(LED5_PIN, 0); } while(0)
-#define LED6_OFF        do { LED_WRITE(LED6_PIN, 0); } while(0)
 
 
 // FUNCTION
 void bsp_led_init(void);
 
 /***************************************************************************************************************/
-/* KEY IO map
- * KEY1 -> PE15
- * KEY2 -> PE13
- * KEY3 -> PE11
- * KEY4 -> PE9
- * KEY5 -> PE7
- * KEY6 -> PB0
- * KEYW -> PA0, wakeup key
+/* Wakeup key IO map
+ * KEYW -> PA0
  */
-#define KEYE_PORT        GPIOE
-#define KEYB_PORT        GPIOB
 #define KEYA_PORT        GPIOA
-#define KEYE_CLK_PORT    RCU_GPIOE
-#define KEYB_CLK_PORT    RCU_GPIOB
 #define KEYA_CLK_PORT    RCU_GPIOA
 
-#define KEY1_PIN        GPIO_PIN_15    /* PE15 */
-#define KEY2_PIN        GPIO_PIN_13    /* PE13 */
-#define KEY3_PIN        GPIO_PIN_11    /* PE11 */
-#define KEY4_PIN        GPIO_PIN_9     /* PE9  */
-#define KEY5_PIN        GPIO_PIN_7     /* PE7  */
-#define KEY6_PIN        GPIO_PIN_0     /* PB0  */
 #define KEYW_PIN        GPIO_PIN_0     /* PA0  */
 
-#define KEY1_READ       gpio_input_bit_get(KEYE_PORT, KEY1_PIN)    /* PE15 */
-#define KEY2_READ       gpio_input_bit_get(KEYE_PORT, KEY2_PIN)    /* PE13 */
-#define KEY3_READ       gpio_input_bit_get(KEYE_PORT, KEY3_PIN)    /* PE11 */
-#define KEY4_READ       gpio_input_bit_get(KEYE_PORT, KEY4_PIN)    /* PE9  */
-#define KEY5_READ       gpio_input_bit_get(KEYE_PORT, KEY5_PIN)    /* PE7  */
-#define KEY6_READ       gpio_input_bit_get(KEYB_PORT, KEY6_PIN)    /* PB0  */
 #define KEYW_READ       gpio_input_bit_get(KEYA_PORT, KEYW_PIN)    /* PA0  */
 
+
+
 // FUNCTION
-void bsp_btn_init(void);
 void bsp_wkup_key_exti_init(void);
 void bsp_enter_deepsleep(void);
 

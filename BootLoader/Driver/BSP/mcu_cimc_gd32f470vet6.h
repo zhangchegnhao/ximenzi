@@ -1,10 +1,3 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2026/04/29
-* Note:
-*/
 #ifndef MCU_CIMC_GD32F470VET6_H
 #define MCU_CIMC_GD32F470VET6_H
 

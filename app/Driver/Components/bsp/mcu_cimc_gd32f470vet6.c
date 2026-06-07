@@ -41,28 +41,11 @@ void bsp_led_init(void)
     /* enable the led clock */
     rcu_periph_clock_enable(LED_CLK_PORT);
     /* configure led GPIO port */ 
-    gpio_mode_set(LED_PORT, GPIO_MODE_OUTPUT, GPIO_PUPD_PULLUP, LED1_PIN | LED2_PIN | LED3_PIN | LED4_PIN | LED5_PIN | LED6_PIN);
-    gpio_output_options_set(LED_PORT, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, LED1_PIN | LED2_PIN | LED3_PIN | LED4_PIN | LED5_PIN | LED6_PIN);
+    gpio_mode_set(LED_PORT, GPIO_MODE_OUTPUT, GPIO_PUPD_PULLUP, LED1_PIN | LED2_PIN);
+    gpio_output_options_set(LED_PORT, GPIO_OTYPE_PP, GPIO_OSPEED_50MHZ, LED1_PIN | LED2_PIN);
 
     LED1_OFF;
     LED2_OFF;
-    LED3_OFF;
-    LED4_OFF;
-    LED5_OFF;
-    LED6_OFF;
-}
-
-void bsp_btn_init(void)
-{
-    /* enable the led clock */
-    rcu_periph_clock_enable(KEYB_CLK_PORT);
-    rcu_periph_clock_enable(KEYE_CLK_PORT);
-    rcu_periph_clock_enable(KEYA_CLK_PORT);
-    
-    /* configure led GPIO port */ 
-    gpio_mode_set(KEYE_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, KEY1_PIN | KEY2_PIN | KEY3_PIN | KEY4_PIN | KEY5_PIN);
-    gpio_mode_set(KEYB_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, KEY6_PIN);
-    gpio_mode_set(KEYA_PORT, GPIO_MODE_INPUT, GPIO_PUPD_PULLUP, KEYW_PIN);
 }
 
 void bsp_wkup_key_exti_init(void)
@@ -129,15 +112,6 @@ static void bsp_spi_disable_for_deepsleep(void)
     spi_disable(GD30_SPI);
 }
 
-static void bsp_sdio_disable_for_deepsleep(void)
-{
-    nvic_irq_disable(SDIO_IRQn);
-    sdio_dma_disable();
-    sdio_clock_disable();
-    sdio_deinit();
-    dma_channel_disable(DMA1, DMA_CH3);
-}
-
 static void bsp_gpio_enter_deepsleep_state(void)
 {
     rcu_periph_clock_enable(RCU_GPIOA);
@@ -148,14 +122,6 @@ static void bsp_gpio_enter_deepsleep_state(void)
 
     LED1_OFF;
     LED2_OFF;
-    LED3_OFF;
-    LED4_OFF;
-    LED5_OFF;
-    LED6_OFF;
-
-    gpio_mode_set(KEYE_PORT, GPIO_MODE_ANALOG, GPIO_PUPD_NONE,
-                  KEY1_PIN | KEY2_PIN | KEY3_PIN | KEY4_PIN | KEY5_PIN);
-    gpio_mode_set(KEYB_PORT, GPIO_MODE_ANALOG, GPIO_PUPD_NONE, KEY6_PIN);
 
     gpio_mode_set(USART_PORT, GPIO_MODE_ANALOG, GPIO_PUPD_NONE, USART_TX | USART_RX);
     gpio_mode_set(USART_RS_PORT, GPIO_MODE_ANALOG, GPIO_PUPD_NONE, USART_RS_TX | USART_RS_RX);
@@ -200,7 +166,6 @@ static void bsp_deepsleep_reinit_after_wakeup(void)
     systick_config();
     update_perf_counter();
     bsp_led_init();
-    bsp_btn_init();
     bsp_usart_init();
     bsp_ttl_usart_init();
     bsp_rs_usart_init();
@@ -222,7 +187,6 @@ void bsp_enter_deepsleep(void)
     bsp_usart_disable_for_deepsleep();
     bsp_oled_disable_for_deepsleep();
     bsp_spi_disable_for_deepsleep();
-    bsp_sdio_disable_for_deepsleep();
 
     adc_disable(ADC0);
     adc_dma_mode_disable(ADC0);

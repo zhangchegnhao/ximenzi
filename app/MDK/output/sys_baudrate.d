@@ -76,7 +76,6 @@
 .\output\sys_baudrate.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\sys_baudrate.o: ..\Driver\Components\gd30ad3344\gd30ad3344.h
 .\output\sys_baudrate.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
-.\output\sys_baudrate.o: ..\Function\APP\led_app.h
 .\output\sys_baudrate.o: ..\Function\APP\adc_app.h
 .\output\sys_baudrate.o: ..\Function\APP\oled_app.h
 .\output\sys_baudrate.o: ..\Function\APP\usart_app.h

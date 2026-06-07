@@ -1,6 +1,6 @@
 Dependencies for Project 'Project', Target 'McuSTUDIO_F470VET6': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
-F (..\USER\src\gd32f4xx_it.c)(0x6A255A3B)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\gd32f4xx_it.o --omf_browse .\output\gd32f4xx_it.crf --depend .\output\gd32f4xx_it.d)
+F (..\USER\src\gd32f4xx_it.c)(0x6A257254)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\gd32f4xx_it.o --omf_browse .\output\gd32f4xx_it.crf --depend .\output\gd32f4xx_it.d)
 I (..\USER\inc\gd32f4xx_it.h)(0x6A2138EA)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
@@ -43,11 +43,10 @@ I (..\Driver\Libraries\Include\gd32f4xx_ipa.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
 I (..\USER\inc\main.h)(0x6A2138EA)
 I (..\USER\inc\systick.h)(0x6A2138EA)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -61,8 +60,8 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 I (..\Protocol\ota_uart\ota_uart.h)(0x6A2536E8)
-F (..\USER\src\main.c)(0x6A25591D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\main.o --omf_browse .\output\main.crf --depend .\output\main.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+F (..\USER\src\main.c)(0x6A2572A7)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\main.o --omf_browse .\output\main.crf --depend .\output\main.d)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -106,7 +105,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -167,8 +165,8 @@ I (..\Driver\Libraries\Include\gd32f4xx_exmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_ipa.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
 I (..\USER\inc\systick.h)(0x6A2138EA)
-F (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.c)(0x6A2558F0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\mcu_cimc_gd32f470vet6.o --omf_browse .\output\mcu_cimc_gd32f470vet6.crf --depend .\output\mcu_cimc_gd32f470vet6.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+F (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.c)(0x6A257253)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\mcu_cimc_gd32f470vet6.o --omf_browse .\output\mcu_cimc_gd32f470vet6.crf --depend .\output\mcu_cimc_gd32f470vet6.d)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -212,7 +210,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -225,9 +222,9 @@ I (..\PACK\perf_counter-2.3.3\perfc_port_default.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
-F (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)()
+F (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)()
 F (..\Driver\Components\gd25qxx\gd25qxx.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\gd25qxx.o --omf_browse .\output\gd25qxx.crf --depend .\output\gd25qxx.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -271,7 +268,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -286,7 +282,7 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 F (..\Driver\Components\gd30ad3344\gd30ad3344.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\gd30ad3344.o --omf_browse .\output\gd30ad3344.crf --depend .\output\gd30ad3344.d)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -329,7 +325,6 @@ I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
 I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -389,66 +384,8 @@ I (..\PACK\perf_counter-2.3.3\perf_counter.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
 I (..\PACK\perf_counter-2.3.3\perfc_port_default.h)(0x6A2138EA)
-F (..\Function\APP\led_app.c)(0x6A253BC0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\led_app.o --omf_browse .\output\led_app.crf --depend .\output\led_app.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
-I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\mpu_armv7.h)(0x6A2138EA)
-I (..\Driver\Device\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
-I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_adc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_can.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_crc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_ctc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dac.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dbg.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dci.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_exti.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_fwdgt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_syscfg.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_iref.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_rtc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_sdio.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_spi.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_timer.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_trng.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_wwdgt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_misc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_enet.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
-I (..\Driver\Libraries\Include\gd32f4xx_exmc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_ipa.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A2138EA)
-I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
-I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
-I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
-I (..\Function\APP\adc_app.h)(0x6A2138EA)
-I (..\Function\APP\oled_app.h)(0x6A2535C1)
-I (..\Function\APP\usart_app.h)(0x6A237AEE)
-I (..\Function\APP\rtc_app.h)(0x6A2138EA)
-I (..\Function\APP\scheduler.h)(0x6A2138EA)
-I (..\PACK\perf_counter-2.3.3\perf_counter.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
-I (..\PACK\perf_counter-2.3.3\perfc_port_default.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
-I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 F (..\Function\APP\oled_app.c)(0x6A253BBD)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\oled_app.o --omf_browse .\output\oled_app.crf --depend .\output\oled_app.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -492,7 +429,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -506,8 +442,8 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_report.h)(0x6A23C2B2)
-F (..\Function\APP\scheduler.c)(0x6A255875)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\scheduler.o --omf_browse .\output\scheduler.crf --depend .\output\scheduler.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+F (..\Function\APP\scheduler.c)(0x6A256AC4)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\scheduler.o --omf_browse .\output\scheduler.crf --depend .\output\scheduler.d)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -551,7 +487,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -566,7 +501,7 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\led_ctrl.h)(0x6A22D7AA)
 F (..\Function\APP\usart_app.c)(0x6A253BBA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\usart_app.o --omf_browse .\output\usart_app.crf --depend .\output\usart_app.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -610,7 +545,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -635,7 +569,7 @@ I (..\Function\sysFunction\sys_sleep.h)(0x6A23D882)
 I (..\Function\sysFunction\sys_ota.h)(0x6A2535C1)
 I (..\Protocol\ota_uart\ota_uart.h)(0x6A2536E8)
 F (..\Function\APP\adc_app.c)(0x6A253BBC)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\adc_app.o --omf_browse .\output\adc_app.crf --depend .\output\adc_app.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -679,7 +613,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -694,7 +627,7 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_pt100.h)(0x6A250916)
 F (..\Function\APP\rtc_app.c)(0x6A22D5A8)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\rtc_app.o --omf_browse .\output\rtc_app.crf --depend .\output\rtc_app.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -738,7 +671,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -751,8 +683,8 @@ I (..\PACK\perf_counter-2.3.3\perfc_port_default.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
-F (..\Function\sysFunction\led_ctrl.c)(0x6A24CDDE)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\led_ctrl.o --omf_browse .\output\led_ctrl.crf --depend .\output\led_ctrl.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+F (..\Function\sysFunction\led_ctrl.c)(0x6A256F5B)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\led_ctrl.o --omf_browse .\output\led_ctrl.crf --depend .\output\led_ctrl.d)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -796,7 +728,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -814,7 +745,7 @@ F (..\Function\sysFunction\sys_device.c)(0x6A2535C1)(--c99 -c --cpu Cortex-M4.fp
 I (..\Function\sysFunction\sys_device.h)(0x6A2385F0)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_storage.h)(0x6A23B9E0)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -857,7 +788,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -873,7 +803,7 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 F (..\Function\sysFunction\sys_time.c)(0x6A23D878)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\sys_time.o --omf_browse .\output\sys_time.crf --depend .\output\sys_time.d)
 I (..\Function\sysFunction\sys_time.h)(0x6A23D868)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -916,7 +846,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -937,7 +866,7 @@ F (..\Function\sysFunction\sys_sample.c)(0x6A2391B4)(--c99 -c --cpu Cortex-M4.fp
 I (..\Function\sysFunction\sys_sample.h)(0x6A238890)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_param.h)(0x6A23B1E8)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -980,7 +909,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -993,7 +921,7 @@ I (..\PACK\perf_counter-2.3.3\perfc_port_default.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
-F (..\Function\sysFunction\sys_storage.c)(0x6A256720)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\sys_storage.o --omf_browse .\output\sys_storage.crf --depend .\output\sys_storage.d)
+F (..\Function\sysFunction\sys_storage.c)(0x6A2572FB)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\sys_storage.o --omf_browse .\output\sys_storage.crf --depend .\output\sys_storage.d)
 I (..\Function\sysFunction\sys_storage.h)(0x6A23B9E0)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_device.h)(0x6A2385F0)
@@ -1001,7 +929,7 @@ I (..\Function\sysFunction\sys_param.h)(0x6A23B1E8)
 I (..\Function\sysFunction\sys_report.h)(0x6A23C2B2)
 I (..\Function\sysFunction\sys_alarm.h)(0x6A23D2AA)
 I (..\Function\sysFunction\sys_dac.h)(0x6A24D958)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1044,7 +972,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -1061,7 +988,7 @@ F (..\Function\sysFunction\sys_dac.c)(0x6A2535C1)(--c99 -c --cpu Cortex-M4.fp.sp
 I (..\Function\sysFunction\sys_dac.h)(0x6A24D958)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_storage.h)(0x6A23B9E0)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1104,7 +1031,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -1129,7 +1055,7 @@ I (..\Function\sysFunction\sys_sample.h)(0x6A238890)
 I (..\Function\sysFunction\sys_param.h)(0x6A23B1E8)
 I (..\Function\sysFunction\sys_storage.h)(0x6A23B9E0)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1172,7 +1098,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\rtc_app.h)(0x6A2138EA)
@@ -1189,7 +1114,7 @@ I (..\Function\sysFunction\sys_sleep.h)(0x6A23D882)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_time.h)(0x6A23D868)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1232,7 +1157,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\rtc_app.h)(0x6A2138EA)
@@ -1248,7 +1172,7 @@ F (..\Function\sysFunction\sys_baudrate.c)(0x6A23EC28)(--c99 -c --cpu Cortex-M4.
 I (..\Function\sysFunction\sys_baudrate.h)(0x6A23E9F6)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (..\Function\sysFunction\sys_device.h)(0x6A2385F0)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1291,7 +1215,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -1316,7 +1239,7 @@ F (..\Function\sysFunction\sys_pt100.c)(0x6A251740)(--c99 -c --cpu Cortex-M4.fp.
 I (..\Function\sysFunction\sys_pt100.h)(0x6A250916)
 I (D:\software\Keil_v5\ARM\ARMCC\include\math.h)(0x5E8E3CC2)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -1359,7 +1282,6 @@ I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
 I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -1400,7 +1322,7 @@ I (..\Function\sysFunction\sys_ota.h)(0x6A2535C1)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
 I (..\Protocol\ota_uart\ota_uart.h)(0x6A2536E8)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
@@ -1443,7 +1365,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\rtc_app.h)(0x6A2138EA)
@@ -1460,7 +1381,7 @@ I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
 F (..\Protocol\ota_uart\ota_uart.c)(0x6A25396F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\ota_uart.o --omf_browse .\output\ota_uart.crf --depend .\output\ota_uart.d)
-I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A2558D0)
+I (..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h)(0x6A257253)
 I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
 I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
 I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
@@ -1504,7 +1425,6 @@ I (..\USER\inc\systick.h)(0x6A2138EA)
 I (..\Driver\Components\oled\oled.h)(0x6A2138EA)
 I (..\Driver\Components\gd25qxx\gd25qxx.h)(0x6A2138EA)
 I (..\Driver\Components\gd30ad3344\gd30ad3344.h)(0x6A2138EA)
-I (..\Function\APP\led_app.h)(0x6A2138EA)
 I (..\Function\APP\adc_app.h)(0x6A2138EA)
 I (..\Function\APP\oled_app.h)(0x6A2535C1)
 I (..\Function\APP\usart_app.h)(0x6A237AEE)
@@ -2354,46 +2274,6 @@ I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_iref.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_sdio.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_spi.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_timer.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_trng.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_wwdgt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_misc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_enet.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
-I (..\Driver\Libraries\Include\gd32f4xx_exmc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_ipa.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_tli.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_sdio.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Driver\Libraries\Include -I ..\USER\inc -I ..\Driver\Components\bsp -I ..\Driver\Components\gd30ad3344 -I ..\Driver\Components\oled -I ..\Driver\Components\gd25qxx -I ..\Driver\Components\ebtn -I ..\Driver\Components\sdio -I ..\Driver\Components\fatfs -I ..\Function\APP -I ..\Function\sysFunction -I ..\Protocol -I ..\Protocol\ringbuffer -I ..\Protocol\ota_uart -I ..\common -I ..\PACK\perf_counter-2.3.3 -I ..\CMSIS\CMSIS_5\CMSIS\Core\Include -I ..\Driver\Device\GD32F4xx\Include-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470 -D__PERF_COUNTER_CFG_USE_SYSTICK_WRAPPER__-o .\output\gd32f4xx_sdio.o --omf_browse .\output\gd32f4xx_sdio.crf --depend .\output\gd32f4xx_sdio.d)
-I (..\Driver\Libraries\Include\gd32f4xx_sdio.h)(0x6A2138EA)
-I (..\Driver\Device\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h)(0x6A2138EA)
-I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h)(0x6A2138EA)
-I (..\CMSIS\CMSIS_5\CMSIS\Core\Include\mpu_armv7.h)(0x6A2138EA)
-I (..\Driver\Device\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
-I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_adc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_can.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_crc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_ctc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dac.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dbg.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dci.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_exti.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_fwdgt.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_syscfg.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_iref.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_rtc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_spi.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_timer.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_trng.h)(0x6A2138EA)

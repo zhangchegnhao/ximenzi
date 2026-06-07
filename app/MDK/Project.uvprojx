@@ -455,11 +455,6 @@
           <GroupName>Function/APP</GroupName>
           <Files>
             <File>
-              <FileName>led_app.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Function\APP\led_app.c</FilePath>
-            </File>
-            <File>
               <FileName>oled_app.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Function\APP\oled_app.c</FilePath>
@@ -695,11 +690,6 @@
               <FilePath>..\Driver\Libraries\Source\gd32f4xx_rtc.c</FilePath>
             </File>
             <File>
-              <FileName>gd32f4xx_sdio.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Libraries\Source\gd32f4xx_sdio.c</FilePath>
-            </File>
-            <File>
               <FileName>gd32f4xx_spi.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Driver\Libraries\Source\gd32f4xx_spi.c</FilePath>
@@ -789,7 +779,7 @@
   <LayerInfo>
     <Layers>
       <Layer>
-        <LayName>&lt;Project Info&gt;</LayName>
+        <LayName>Project</LayName>
         <LayTarg>0</LayTarg>
         <LayPrjMark>1</LayPrjMark>
       </Layer>

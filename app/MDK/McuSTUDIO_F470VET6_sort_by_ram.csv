@@ -1,7 +1,7 @@
 File_name,ram_percent,ram,flash,Code,RO_data,RW_data,ZI_data
 ota_uart.o,78.526604%,36913,2575,2574,0,1,36912
 startup_gd32f450_470.o,17.427191%,8192,464,36,428,0,8192
-mcu_cimc_gd32f470vet6.o,2.408152%,1132,3628,3604,0,24,1108
+mcu_cimc_gd32f470vet6.o,2.408152%,1132,3380,3356,0,24,1108
 usart_app.o,1.101964%,518,518,512,0,6,512
 scheduler.o,0.136150%,64,164,100,0,64,0
 perf_counter.o,0.136150%,64,996,928,4,64,0
