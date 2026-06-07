@@ -59,19 +59,12 @@ int main(void)
     bsp_rtc_init();
     my_printf(DEBUG_USART, "BOOT: rtc done\r\n");
 
-    sd_fatfs_init();
-    app_btn_init();
-
     my_printf(DEBUG_USART, "BOOT: oled init...\r\n");
     OLED_Init();
     my_printf(DEBUG_USART, "BOOT: oled done\r\n");
 
     // test_spi_flash();  /* 调试用，注释以释放 sector 0；持久化区改用 0x000000 起始 */
-#if SD_FATFS_DEMO_ENABLE
-    sd_fatfs_test();
-#else
-    my_printf(DEBUG_USART, "BOOT: sd_fatfs_test skipped (SD_FATFS_DEMO_ENABLE=0)\r\n");
-#endif
+
 
     sys_storage_init();
     sys_alarm_init();

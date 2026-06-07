@@ -35,7 +35,6 @@ OF SUCH DAMAGE.
 #include "gd32f4xx_it.h"
 #include "main.h"
 #include "systick.h"
-#include "sdio_sdcard.h"
 #include "mcu_cimc_gd32f470vet6.h"
 #include "ota_uart.h"
 #include "string.h"
@@ -231,7 +230,6 @@ void EXTI0_IRQHandler(void)
 
 void SDIO_IRQHandler(void)
 {
-    sd_interrupts_process();
 }
 
 /*!

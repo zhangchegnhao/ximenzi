@@ -13,21 +13,15 @@
 #include "gd32f4xx_dma.h"
 #include "systick.h"
 
-#include "ebtn.h"
 #include "oled.h"
 #include "gd25qxx.h"
 #include "gd30ad3344.h"
-#include "sdio_sdcard.h"
-#include "ff.h"
-#include "diskio.h"
 
-#include "sd_app.h"
 #include "led_app.h"
 #include "adc_app.h"
 #include "oled_app.h"
 #include "usart_app.h"
 #include "rtc_app.h"
-#include "btn_app.h"
 #include "scheduler.h"
 
 #include "perf_counter.h"

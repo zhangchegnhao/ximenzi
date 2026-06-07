@@ -424,21 +424,6 @@
               <FileType>1</FileType>
               <FilePath>..\Driver\Components\gd25qxx\gd25qxx.c</FilePath>
             </File>
-            <File>
-              <FileName>lfs.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\gd25qxx\lfs.c</FilePath>
-            </File>
-            <File>
-              <FileName>lfs_port.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\gd25qxx\lfs_port.c</FilePath>
-            </File>
-            <File>
-              <FileName>lfs_util.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\gd25qxx\lfs_util.c</FilePath>
-            </File>
           </Files>
         </Group>
         <Group>
@@ -467,63 +452,8 @@
           </Files>
         </Group>
         <Group>
-          <GroupName>Driver/Components/ebtn</GroupName>
-          <Files>
-            <File>
-              <FileName>bit_array.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Driver\Components\ebtn\bit_array.h</FilePath>
-            </File>
-            <File>
-              <FileName>ebtn.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\ebtn\ebtn.c</FilePath>
-            </File>
-            <File>
-              <FileName>ebtn.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>..\Driver\Components\ebtn\ebtn.h</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Driver/Components/sdio</GroupName>
-          <Files>
-            <File>
-              <FileName>sdio_sdcard.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\sdio\sdio_sdcard.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
-          <GroupName>Driver/Components/fatfs</GroupName>
-          <Files>
-            <File>
-              <FileName>diskio.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\fatfs\diskio.c</FilePath>
-            </File>
-            <File>
-              <FileName>ff.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\fatfs\ff.c</FilePath>
-            </File>
-            <File>
-              <FileName>ccsbcs.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Driver\Components\fatfs\option\ccsbcs.c</FilePath>
-            </File>
-          </Files>
-        </Group>
-        <Group>
           <GroupName>Function/APP</GroupName>
           <Files>
-            <File>
-              <FileName>btn_app.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Function\APP\btn_app.c</FilePath>
-            </File>
             <File>
               <FileName>led_app.c</FileName>
               <FileType>1</FileType>
@@ -548,11 +478,6 @@
               <FileName>adc_app.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Function\APP\adc_app.c</FilePath>
-            </File>
-            <File>
-              <FileName>sd_app.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Function\APP\sd_app.c</FilePath>
             </File>
             <File>
               <FileName>rtc_app.c</FileName>

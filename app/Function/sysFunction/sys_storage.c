@@ -20,7 +20,7 @@
 
 #define STORAGE_FLASH_ADDR   0x000000U
 #define STORAGE_MAGIC        0xCAFE5707U  /* 当前持久化数据格式标识 */
-#define STORAGE_VERSION      0x0010U
+#define STORAGE_VERSION      0x0012U
 
 /************************* 类型定义 ************************/
 

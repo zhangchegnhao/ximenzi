@@ -134,7 +134,6 @@ static void bsp_sdio_disable_for_deepsleep(void)
     nvic_irq_disable(SDIO_IRQn);
     sdio_dma_disable();
     sdio_clock_disable();
-    sd_power_off();
     sdio_deinit();
     dma_channel_disable(DMA1, DMA_CH3);
 }
@@ -212,7 +211,6 @@ static void bsp_deepsleep_reinit_after_wakeup(void)
     bsp_adc1_init();
     bsp_gd25qxx_init();
     bsp_gd30ad3344_init();
-    sd_fatfs_init();
 }
 
 void bsp_enter_deepsleep(void)
