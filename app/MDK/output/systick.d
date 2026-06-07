@@ -1,7 +1,7 @@
 .\output\systick.o: ..\USER\src\systick.c
 .\output\systick.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\systick.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\systick.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\systick.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\systick.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\systick.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\systick.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -60,7 +60,7 @@
 .\output\systick.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\systick.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\systick.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\systick.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\systick.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\systick.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\systick.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\systick.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h

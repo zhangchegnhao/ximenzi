@@ -2,10 +2,14 @@
 #include "sys_storage.h"
 #include "mcu_cimc_gd32f470vet6.h"
 
+/************************ 变量定义 ************************/
+
 static uint16_t s_device_id       = SYS_DEVICE_DEFAULT_ID;
 static uint8_t  s_reboot_pending  = 0U;
 static uint8_t  s_startup_hb_pend = 1U;  /* send HB once after power-on/reset */
 static uint8_t  s_baud_code       = SYS_DEVICE_BAUD_CODE_DEFAULT;
+
+/************************ 函数定义 ************************/
 
 uint16_t sys_device_get_id(void)
 {
@@ -46,9 +50,7 @@ void sys_device_request_reboot(void)
 void sys_device_reboot_if_pending(void)
 {
     if (s_reboot_pending) {
-        /* M-01 加固：复位前显式关 RS485 发送驱动（DE=0 接收模式），
-           避免 NVIC_SystemReset 引起 TX 翻转通过浮空 DE 漏到总线，
-           PC 端收到杂波显示 '?'。 */
+        /* 复位前关闭 RS485 发送驱动，保持总线处于接收状态。 */
         RS485_CS_SET(0);
         NVIC_SystemReset();
     }

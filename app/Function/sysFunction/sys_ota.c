@@ -1,27 +1,27 @@
-/* Function/sysFunction/sys_ota.c - N-02 OTA 准备阶段状态机
- *
- * 状态流转：
- *   IDLE ──0x0502──▶ VERIFYING ──100ms idle──▶ RESP_PENDING ──take──▶ IDLE
- *
- * 复用：
- *   - get_system_ms()   (USER/systick)            ：毫秒戳
- *   - proto_build_ok()  (Protocol/proto_frame)    ：OK 帧 (FF)
- *   - proto_build_err() (Protocol/proto_frame)    ：FF + 0x0502 错误帧
- *   - sys_device_get_id()                          ：device_id
- */
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：sys_ota.c
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
+/************************* 头文件 *************************/
+
 #include "sys_ota.h"
 #include <stddef.h>
 #include "proto_frame.h"
 #include "proto_cmd.h"
 #include "sys_device.h"
 
-/* get_system_ms 在 USER/systick 声明，外部可见 */
+/************************* 宏定义 *************************/
+
 extern uint32_t get_system_ms(void);
 
 #define SYS_OTA_IDLE_TIMEOUT_MS  100U
 #define SYS_OTA_MAGIC_LEN        4U
 
-/* BootLoader bl_package.h BL_FW_PACKAGE_MAGIC = 0x5AA5C33C，字节流前 4B */
+/* 固件包字节流前 4 字节魔术字。 */
 #define SYS_OTA_MAGIC_B0  0x5AU
 #define SYS_OTA_MAGIC_B1  0xA5U
 #define SYS_OTA_MAGIC_B2  0xC3U
@@ -33,12 +33,16 @@ typedef enum {
     SYS_OTA_STATE_RESP_PENDING
 } sys_ota_state_t;
 
+/************************ 变量定义 ************************/
+
 static sys_ota_state_t s_state         = SYS_OTA_STATE_IDLE;
 static uint8_t         s_magic_buf[SYS_OTA_MAGIC_LEN];
 static uint16_t        s_magic_filled  = 0U;
 static uint32_t        s_rx_count      = 0U;
 static uint32_t        s_last_rx_ms    = 0U;
 static bool            s_resp_is_ok    = false;
+
+/************************ 函数定义 ************************/
 
 void sys_ota_init(void)
 {
@@ -54,7 +58,7 @@ void sys_ota_request_verify(void)
     s_state        = SYS_OTA_STATE_VERIFYING;
     s_magic_filled = 0U;
     s_rx_count     = 0U;
-    /* 起算时刻；尚未收到字节时 tick 不计超时（rx_count==0 守卫） */
+    /* 尚未收到字节时不计空闲超时。 */
     s_last_rx_ms   = get_system_ms();
     s_resp_is_ok   = false;
 }
@@ -81,7 +85,7 @@ void sys_ota_feed(const uint8_t *data, uint16_t len)
 void sys_ota_tick(uint32_t now_ms)
 {
     if (s_state != SYS_OTA_STATE_VERIFYING) return;
-    /* 还没收到任何字节 → 不计超时（避免命令一进来立刻误判完成） */
+    /* 未接收到固件数据前不进入应答状态。 */
     if (s_rx_count == 0U) return;
     if ((uint32_t)(now_ms - s_last_rx_ms) < SYS_OTA_IDLE_TIMEOUT_MS) return;
 
@@ -103,17 +107,17 @@ uint16_t sys_ota_take_pending_response(char *buf, uint16_t buf_size)
     uint16_t my_id = sys_device_get_id();
     uint16_t len;
     if (s_resp_is_ok) {
-        /* OK：A5B6 <id> 02 0502 01 02 FF <crc> B6A5 */
         len = proto_build_ok(my_id, CMD_OTA_PREPARE, buf, buf_size);
     } else {
-        /* ERROR：A5B6 <id> FF 0502 00 02 <crc> B6A5（保留 orig_cmd） */
         len = proto_build_err(my_id, CMD_OTA_PREPARE, buf, buf_size);
     }
 
-    /* 应答取走后恢复 IDLE，准备下一轮 */
+    /* 应答取走后恢复空闲状态。 */
     s_state        = SYS_OTA_STATE_IDLE;
     s_magic_filled = 0U;
     s_rx_count     = 0U;
     s_resp_is_ok   = false;
     return len;
 }
+
+/****************************End*****************************/

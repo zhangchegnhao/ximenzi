@@ -1,3 +1,5 @@
+/************************* 头文件 *************************/
+
 #include "mcu_cimc_gd32f470vet6.h"
 #include "usart_app.h"
 #include "ota_uart.h"
@@ -12,13 +14,17 @@
 #include <stddef.h>
 #include <string.h>
 
-/* 1 工程统一使用 perf_counter 的 get_system_ms() 取得毫秒时间戳 */
+/************************* 宏定义 *************************/
+
+/* 系统毫秒时基统一取自 perf_counter 模块。 */
 #define systick_get_ms()  ((uint32_t)get_system_ms())
 
 #define OTA_RING_BUFFER_SIZE        (32 * 1024U)
 #define OTA_STREAM_WRITE_CHUNK      512U
 #define OTA_CONTEST_MAGIC           0x3CC3A55AUL
 #define OTA_CONTEST_IDLE_DONE_MS    1500U
+
+/************************* 类型定义 ************************/
 
 typedef enum
 {
@@ -45,14 +51,17 @@ typedef struct
     bool rx_overflow;
 } ota_context_t;
 
+/************************ 变量定义 ************************/
+
 static ota_context_t s_ota_ctx;
 static uint8_t s_param_page_cache[BL_PARAM_PAGE_SIZE];
 static uint8_t s_ring_buffer_storage[OTA_RING_BUFFER_SIZE];
 static ring_buffer_t s_ring_buffer;
 
-/* N-01 / fast upgrade 跨复位标志的 pending 位。dispatch 收 0x0501 时置 1，
-   uart_task 在 OK 帧发出之后、reboot 之前调 apply 真正擦写参数页。 */
+/* 跨复位升级请求标志。收到升级请求后先置位，应答完成后再擦写 BootLoader 参数页。 */
 static volatile bool s_fast_upgrade_mark_pending = false;
+
+/************************ 函数定义 ************************/
 
 /* 增量计算 CRC32：OTA 头校验、固件整包校验、Boot 参数校验都复用这个算法。 */
 static uint32_t crc32_update(uint32_t crc, const uint8_t *data, uint32_t len)
@@ -466,8 +475,7 @@ void ota_uart_process_frame(const uint8_t *data, uint32_t len)
         return;
     }
 
-    /* N-02：0x0502 验证态下，sys_ota 抢占字节流，不进入流式 OTA 接收。
-       避免错误固件包前 4B（魔术字校验对象）反而被流式接收识别成 contest 头。 */
+    /* 升级校验态下由 sys_ota 接管字节流，避免原始固件数据进入流式接收状态机。 */
     if (sys_ota_is_verifying()) {
         sys_ota_feed(data, (uint16_t)len);
         return;
@@ -479,8 +487,7 @@ void ota_uart_process_frame(const uint8_t *data, uint32_t len)
     }
 }
 
-/* N-01 触发：dispatch 收 0x0501 时调用，仅置 pending，不立即写 Flash。
-   真正擦写在 OK 应答帧发出之后由 ota_apply_fast_upgrade_mark_if_pending 完成。 */
+/* 升级请求应答前只设置 pending 标志，参数页擦写由应答发送完成后统一执行。 */
 void ota_request_fast_upgrade_mark(void)
 {
     s_fast_upgrade_mark_pending = true;
@@ -521,8 +528,7 @@ bool ota_apply_fast_upgrade_mark_if_pending(void)
     main_param.last_error     = BL_ERR_NONE;
     main_param.app1_addr      = BL_APP1_START_ADDR;
     main_param.app2_addr      = BL_APP2_START_ADDR;
-    /* N-全套：把 APP 当前 baud_code 写进参数页，让 BL 启动后切到同一波特率。
-       BL 是看到 magic/version/tail 都对就信任 app_baud_code，无效码兜底 19200。 */
+    /* 将 APP 当前波特率写入参数页，BootLoader 启动后保持同一串口速率。 */
     main_param.app_baud_code  = (uint32_t)sys_device_get_baudrate_code();
     main_param.param_crc32    = param_calc_crc(&main_param);
     backup_param = main_param;
@@ -589,3 +595,5 @@ void ota_uart_task(void)
         }
     }
 }
+
+/****************************End*****************************/

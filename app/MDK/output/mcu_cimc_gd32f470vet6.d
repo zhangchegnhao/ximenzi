@@ -2,7 +2,7 @@
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\USER\inc\systick.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Components\oled\oled.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,8 +92,8 @@
 .\output\mcu_cimc_gd32f470vet6.o: ..\Function\APP\btn_app.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\Function\APP\scheduler.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\mcu_cimc_gd32f470vet6.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\mcu_cimc_gd32f470vet6.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\mcu_cimc_gd32f470vet6.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

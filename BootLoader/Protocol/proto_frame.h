@@ -1,6 +1,15 @@
-/* Protocol/proto_frame.h - Frame parser and builder API */
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：proto_frame.h
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
 #ifndef PROTO_FRAME_H
 #define PROTO_FRAME_H
+
+/************************* 头文件 *************************/
 
 #include <stdint.h>
 #include "proto_cmd.h"
@@ -9,7 +18,8 @@
 extern "C" {
 #endif
 
-/* ── Constants ───────────────────────────────────────────────────────── */
+/************************* 宏定义 *************************/
+
 #define PROTO_PAYLOAD_MAX   128U
 
 /* Fixed overhead: start(2)+devid(2)+type(1)+cmd(2)+plen(1)+ver(1)+crc(2)+end(2) = 13 bytes
@@ -28,7 +38,8 @@ extern "C" {
 #define PROTO_ERR_BUF_SMALL  -6
 #define PROTO_ERR_ODD_LEN    -7
 
-/* ── Frame struct ────────────────────────────────────────────────────── */
+/************************* 类型定义 ************************/
+
 typedef struct {
     uint16_t device_id;
     uint8_t  frame_type;
@@ -38,7 +49,7 @@ typedef struct {
     uint8_t  payload[PROTO_PAYLOAD_MAX];
 } ProtoFrame;
 
-/* ── API ─────────────────────────────────────────────────────────────── */
+/************************ 函数声明 ************************/
 
 /*
  * proto_parse - decode ASCII hex string from UART into ProtoFrame
@@ -73,7 +84,7 @@ uint16_t proto_build_err(uint16_t device_id, uint16_t orig_cmd,
                          char *buf, uint16_t buf_size);
 
 /*
- * proto_try_get_device_id - 轻量级解出帧头中的 device_id（K-01 用）
+ * proto_try_get_device_id - 轻量级解出帧头中的 device_id
  *   仅校验起始标志 + 解出 device_id，不校验 CRC / 长度 / 结束标志。
  *   用于 CRC 错误或长度不匹配场景，判定是否应回错误帧。
  * @ascii     : ASCII hex 字符串
@@ -129,3 +140,5 @@ uint16_t proto_build_auto_report(uint16_t device_id,
 #endif
 
 #endif /* PROTO_FRAME_H */
+
+/****************************End*****************************/

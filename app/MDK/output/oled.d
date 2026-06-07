@@ -1,6 +1,6 @@
 .\output\oled.o: ..\Driver\Components\oled\oled.c
 .\output\oled.o: ..\Driver\Components\oled\oled.h
-.\output\oled.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\oled.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\oled.o: ..\Driver\Components\oled\oledfont.h
 .\output\oled.o: ..\Driver\Libraries\Include\gd32f4xx_i2c.h
 .\output\oled.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
@@ -62,7 +62,7 @@
 .\output\oled.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\oled.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\oled.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\oled.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\oled.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\oled.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,6 +70,6 @@
 .\output\oled.o: ..\Driver\Libraries\Include\gd32f4xx_tli.h
 .\output\oled.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\oled.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\oled.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\oled.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\oled.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\oled.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h

@@ -1,5 +1,15 @@
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：ota_uart.h
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
 #ifndef OTA_UART_H
 #define OTA_UART_H
+
+/************************* 头文件 *************************/
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -7,6 +17,8 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
+
+/************************ 函数声明 ************************/
 
 /**
  * @brief 复位 OTA 串口接收状态。
@@ -41,7 +53,7 @@ void ota_uart_process_frame(const uint8_t *data, uint32_t len);
 void ota_uart_task(void);
 
 /**
- * @brief 标记"APP 主动触发升级请求"。N-01 (0x0501) 应答 OK 后调用。
+ * @brief 标记 APP 主动触发的升级请求。
  *
  * 仅设置内部 pending 标志，不立即写 Flash。真正擦写参数页由
  * ota_apply_fast_upgrade_mark_if_pending() 在 uart_task 应答发完之后执行，
@@ -65,3 +77,5 @@ bool ota_apply_fast_upgrade_mark_if_pending(void);
 #endif
 
 #endif /* OTA_UART_H */
+
+/****************************End*****************************/

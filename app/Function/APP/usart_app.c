@@ -1,10 +1,13 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2025/06/05
-* Note:
-*/
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：usart_app.c
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
+/************************* 头文件 *************************/
+
 #include "mcu_cimc_gd32f470vet6.h"
 #include "proto_dispatch.h"
 #include "proto_frame.h"
@@ -18,7 +21,11 @@
 #include "oled_app.h"
 #include "ota_uart.h"
 
+/************************* 宏定义 *************************/
+
 #define RS_RESP_BUF_SIZE  (PROTO_ASCII_MAX_LEN)
+
+/************************ 变量定义 ************************/
 
 __IO uint16_t tx_count = 0;
 __IO uint8_t rx_flag = 0;
@@ -27,6 +34,8 @@ uint8_t uart_dma_buffer[512] = {0};
 volatile uint8_t  rs_rx_flag = 0;
 volatile uint16_t rs_rx_len  = 0;
 extern uint8_t rs_rxbuffer[AUX_USART_RXBUFFER_SIZE];
+
+/************************ 函数定义 ************************/
 
 int my_printf(uint32_t usart_periph, const char *format, ...)
 {
@@ -65,7 +74,7 @@ void rs_usart_send(const char *str, uint16_t len)
 
 void uart_task(void)
 {
-    /* Send startup heartbeat once after power-on / reset */
+    /* 上电或复位后发送一次设备心跳。 */
     if (sys_device_startup_hb_pending()) {
         sys_device_clear_startup_hb();
         char hb_buf[PROTO_ASCII_MIN_LEN + 1U];
@@ -95,20 +104,17 @@ void uart_task(void)
 
         memset(rs_rxbuffer, 0, len);
 
-        /* N-01：reboot 前若有 fast-upgrade pending 标记，先擦写 BL 参数页。
-           ~30ms 操作；放在 OK 帧已经发出之后、NVIC_SystemReset() 之前。
-           写参数页成功后立刻把 OLED 刷成 "Bootloader" 画面，
-           利用 SSD1306 显存复位不丢的特性，让 BL 阶段无需自驱 OLED。 */
+        /* 若本次命令请求进入 BootLoader，则在应答发送完成后写参数页标志。 */
         if (ota_apply_fast_upgrade_mark_if_pending()) {
             oled_show_bootloader_screen();
         }
 
-        /* Execute any deferred action (e.g. reboot, sleep) after response is sent */
+        /* 延迟动作必须在应答完整发送后执行。 */
         sys_device_reboot_if_pending();
         sys_sleep_execute_if_pending();
     }
 
-    /* Auto-report periodic check（首帧由 dispatch 应答返回，这里发后续帧） */
+    /* 自动上报周期检查，首帧由命令应答返回。 */
     {
         uint32_t now = get_system_ms();
         if (sys_report_should_send(now)) {
@@ -126,11 +132,10 @@ void uart_task(void)
         }
     }
 
-    /* Alarm threshold check（每周期检查，仅上升沿触发记录 + 主动模式上报） */
+    /* 告警阈值检查，仅在越限上升沿记录。 */
     sys_alarm_tick();
 
-    /* N-02: OTA 准备阶段验证状态机；空闲超时后取出 OK/ERROR 应答发出。
-       必须在 ota_uart_task() 前调，确保字节流仍被 sys_ota 抢占期间不让流式 OTA 跑。 */
+    /* 固件传输准备阶段由魔术字验证状态机先接管串口字节流。 */
     {
         uint32_t ota_now = get_system_ms();
         sys_ota_tick(ota_now);
@@ -142,7 +147,8 @@ void uart_task(void)
         }
     }
 
-    /* OTA：识别 RS485 流中的 OTA 头并把后续字节写入下载缓存；
-       接收完整后会自动提交 Boot 参数并复位，跳入 BootLoader 完成 APP1 更新。 */
+    /* 普通升级流处理。 */
     ota_uart_task();
 }
+
+/****************************End*****************************/

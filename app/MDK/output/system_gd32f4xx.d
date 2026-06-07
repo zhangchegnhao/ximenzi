@@ -1,7 +1,7 @@
 .\output\system_gd32f4xx.o: ..\Driver\Device\GD32F4xx\Source\system_gd32f4xx.c
 .\output\system_gd32f4xx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\system_gd32f4xx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\system_gd32f4xx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\system_gd32f4xx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\system_gd32f4xx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\system_gd32f4xx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\system_gd32f4xx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -60,7 +60,7 @@
 .\output\system_gd32f4xx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\system_gd32f4xx.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\system_gd32f4xx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\system_gd32f4xx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\system_gd32f4xx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\system_gd32f4xx.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\system_gd32f4xx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\system_gd32f4xx.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h

@@ -1,6 +1,6 @@
 .\output\proto_dispatch.o: ..\Protocol\proto_dispatch.c
 .\output\proto_dispatch.o: ..\Protocol\proto_dispatch.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\proto_dispatch.o: ..\Protocol\proto_frame.h
 .\output\proto_dispatch.o: ..\Protocol\proto_cmd.h
 .\output\proto_dispatch.o: ..\Function\sysFunction\sys_device.h
@@ -14,7 +14,7 @@
 .\output\proto_dispatch.o: ..\Function\sysFunction\sys_sleep.h
 .\output\proto_dispatch.o: ..\Function\sysFunction\sys_baudrate.h
 .\output\proto_dispatch.o: ..\Function\sysFunction\sys_ota.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
 .\output\proto_dispatch.o: ..\Protocol\ota_uart\ota_uart.h
 .\output\proto_dispatch.o: ..\Function\APP\usart_app.h
 .\output\proto_dispatch.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
@@ -78,7 +78,7 @@
 .\output\proto_dispatch.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\proto_dispatch.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\proto_dispatch.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\proto_dispatch.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\proto_dispatch.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\proto_dispatch.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -87,7 +87,7 @@
 .\output\proto_dispatch.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\proto_dispatch.o: ..\USER\inc\systick.h
 .\output\proto_dispatch.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\proto_dispatch.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\proto_dispatch.o: ..\Driver\Components\oled\oled.h
 .\output\proto_dispatch.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -108,7 +108,7 @@
 .\output\proto_dispatch.o: ..\Function\APP\btn_app.h
 .\output\proto_dispatch.o: ..\Function\APP\scheduler.h
 .\output\proto_dispatch.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\proto_dispatch.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\proto_dispatch.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\proto_dispatch.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

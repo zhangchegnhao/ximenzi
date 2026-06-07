@@ -2,7 +2,7 @@
 .\output\scheduler.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\scheduler.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\scheduler.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\scheduler.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\scheduler.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\scheduler.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\scheduler.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\scheduler.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\scheduler.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\scheduler.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\scheduler.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\scheduler.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\scheduler.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\scheduler.o: ..\USER\inc\systick.h
 .\output\scheduler.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\scheduler.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\scheduler.o: ..\Driver\Components\oled\oled.h
 .\output\scheduler.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,9 +92,9 @@
 .\output\scheduler.o: ..\Function\APP\btn_app.h
 .\output\scheduler.o: ..\Function\APP\scheduler.h
 .\output\scheduler.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\scheduler.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\scheduler.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\scheduler.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\scheduler.o: ..\Function\sysFunction\led_ctrl.h

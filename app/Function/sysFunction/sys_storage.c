@@ -1,9 +1,13 @@
-/* Function/sysFunction/sys_storage.c
- * 外部 SPI Flash（GD25Qxx）持久化层。
- * 复用 spi_flash_* 已有封装，sector 大小 4KB。
- * 存储区起始地址：0x000000（test_spi_flash 已注释，sector 0 可用）
- * blob 含 magic + version + 所有持久化字段 + checksum，校验失败时回退默认。
- */
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：sys_storage.c
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
+/************************* 头文件 *************************/
+
 #include "sys_storage.h"
 #include "sys_device.h"
 #include "sys_param.h"
@@ -12,9 +16,13 @@
 #include "sys_dac.h"
 #include "mcu_cimc_gd32f470vet6.h"
 
+/************************* 宏定义 *************************/
+
 #define STORAGE_FLASH_ADDR   0x000000U
-#define STORAGE_MAGIC        0xCAFE5707U  /* v7：再次让旧 blob 失效（测评后 baud=115200 残留） */
+#define STORAGE_MAGIC        0xCAFE5707U  /* 当前持久化数据格式标识 */
 #define STORAGE_VERSION      0x0010U
+
+/************************* 类型定义 ************************/
 
 #pragma pack(push, 1)
 typedef struct {
@@ -35,8 +43,12 @@ typedef struct {
 } SysStorageBlob;
 #pragma pack(pop)
 
+/************************ 变量定义 ************************/
+
 /* 阻止 setter 在 init 阶段回写 Flash（避免恢复值时反复擦写） */
 static uint8_t s_loading = 0U;
+
+/************************ 函数定义 ************************/
 
 /* 简单字节和校验，覆盖除 checksum 字段外的所有字节 */
 static uint32_t blob_checksum(const SysStorageBlob *b)
@@ -101,3 +113,5 @@ void sys_storage_init(void)
         sys_storage_save();
     }
 }
+
+/****************************End*****************************/

@@ -1,20 +1,18 @@
-/* Protocol/proto_frame.c - Frame parser and builder
- * Frames are transmitted as ASCII hex strings per confine.md §2.
- * Example: 0xA5B6 on wire = ASCII chars 'A','5','B','6'.
- * CRC-16-Modbus is computed over binary data (start flag → content inclusive).
- */
+/************************* 头文件 *************************/
+
 #include "proto_frame.h"
 #include "proto_crc.h"
 #include <stddef.h>
 
-/* ── Fixed frame markers ─────────────────────────────────────────────── */
+/************************* 宏定义 *************************/
+
+/* 固定帧起止标志。 */
 #define FRAME_START  0xA5B6U
 #define FRAME_END    0xB6A5U
 
-/* ── Internal helpers ────────────────────────────────────────────────── */
+/************************ 函数定义 ************************/
 
-/* Convert a single hex ASCII char to its 4-bit nibble value.
-   Returns 0xFF if the character is not a valid hex digit. */
+/* 将单个 ASCII 十六进制字符转换为 4bit 数值，非法字符返回 0xFF。 */
 static uint8_t hex_nibble(char c)
 {
     if (c >= '0' && c <= '9') return (uint8_t)(c - '0');
@@ -23,8 +21,7 @@ static uint8_t hex_nibble(char c)
     return 0xFFU;
 }
 
-/* Convert two consecutive ASCII hex chars at src[0..1] to one byte.
-   Returns 0 on success, -1 if either char is invalid. */
+/* 将两个连续 ASCII 十六进制字符转换为一个字节。 */
 static int ascii2byte(const char *src, uint8_t *out)
 {
     uint8_t hi = hex_nibble(src[0]);
@@ -34,15 +31,13 @@ static int ascii2byte(const char *src, uint8_t *out)
     return 0;
 }
 
-/* Write one byte as two uppercase ASCII hex chars into dst[0..1]. */
+/* 将一个字节转换为两个大写 ASCII 十六进制字符。 */
 static void byte2ascii(uint8_t b, char *dst)
 {
     static const char HEX[] = "0123456789ABCDEF";
     dst[0] = HEX[(b >> 4) & 0x0FU];
     dst[1] = HEX[b & 0x0FU];
 }
-
-/* ── Lightweight device-id extractor (K-01) ──────────────────────────── */
 
 int proto_try_get_device_id(const char *ascii, uint16_t ascii_len, uint16_t *out_id)
 {
@@ -60,8 +55,6 @@ int proto_try_get_device_id(const char *ascii, uint16_t ascii_len, uint16_t *out
     *out_id = ((uint16_t)b[2] << 8) | b[3];
     return 0;
 }
-
-/* ── Parse ───────────────────────────────────────────────────────────── */
 
 int proto_parse(const char *ascii, uint16_t ascii_len, ProtoFrame *out)
 {
@@ -89,17 +82,17 @@ int proto_parse(const char *ascii, uint16_t ascii_len, ProtoFrame *out)
             return PROTO_ERR_TOO_SHORT; /* invalid hex char treated as truncated */
     }
 
-    /* ── Validate start flag (bytes 0-1) ── */
+    /* 校验起始标志。 */
     uint16_t start = ((uint16_t)bin[0] << 8) | bin[1];
     if (start != FRAME_START)
         return PROTO_ERR_START_FLAG;
 
-    /* ── Validate end flag (last 2 bytes) ── */
+    /* 校验结束标志。 */
     uint16_t end = ((uint16_t)bin[bin_len - 2U] << 8) | bin[bin_len - 1U];
     if (end != FRAME_END)
         return PROTO_ERR_END_FLAG;
 
-    /* ── Extract fixed header fields ──
+    /* 解析固定帧头字段。
        Byte offsets in binary frame:
          0-1  : start flag
          2-3  : device ID
@@ -118,7 +111,7 @@ int proto_parse(const char *ascii, uint16_t ascii_len, ProtoFrame *out)
     if (payload_len > PROTO_PAYLOAD_MAX)
         return PROTO_ERR_BUF_SMALL;
 
-    /* ── Validate CRC ── (covers bytes 0 .. 9+payload_len-1) */
+    /* 校验 CRC，范围为 start flag 到 payload 末尾。 */
     uint16_t crc_range_len = (uint16_t)(PROTO_FRAME_OVERHEAD_BIN - 4U + payload_len);
     /* overhead 13 - crc(2) - end(2) = 9 base + payload_len */
     uint16_t crc_calc = proto_crc16(bin, crc_range_len);
@@ -127,7 +120,7 @@ int proto_parse(const char *ascii, uint16_t ascii_len, ProtoFrame *out)
     if (crc_calc != crc_recv)
         return PROTO_ERR_CRC;
 
-    /* ── Populate output struct ── */
+    /* 填充输出结构体。 */
     out->device_id   = ((uint16_t)bin[2] << 8) | bin[3];
     out->frame_type  = bin[4];
     out->cmd_word    = ((uint16_t)bin[5] << 8) | bin[6];
@@ -139,8 +132,6 @@ int proto_parse(const char *ascii, uint16_t ascii_len, ProtoFrame *out)
 
     return PROTO_OK;
 }
-
-/* ── Build ───────────────────────────────────────────────────────────── */
 
 uint16_t proto_build(const ProtoFrame *frame, char *buf, uint16_t buf_size)
 {
@@ -196,8 +187,6 @@ uint16_t proto_build(const ProtoFrame *frame, char *buf, uint16_t buf_size)
     buf[bin_len * 2U] = '\0';
     return (uint16_t)(bin_len * 2U);
 }
-
-/* ── Convenience builders ────────────────────────────────────────────── */
 
 uint16_t proto_build_ack(uint16_t device_id, uint16_t cmd_word,
                          const uint8_t *payload, uint8_t payload_len,
@@ -281,3 +270,5 @@ uint16_t proto_build_auto_report(uint16_t device_id,
     return proto_build_ack(device_id, CMD_AUTO_REPORT_ON,
                            payload, 12U, buf, buf_size);
 }
+
+/****************************End*****************************/

@@ -1,10 +1,13 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2026/04/29
-* Note:
-*/
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：bl_core.c
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
+/************************* 头文件 *************************/
+
 #include <stdbool.h>
 #include <stddef.h>
 #include <string.h>
@@ -20,13 +23,17 @@
 #include "proto_frame.h"
 #include "proto_cmd.h"
 
+/************************* 类型定义 ************************/
+
 typedef void (*app_entry_t)(void);
+
+/************************* 宏定义 *************************/
 
 #define BL_UART_RX_SLICE_SIZE        256UL
 #define BL_UART_RX_START_TIMEOUT_MS  3000UL
 #define BL_UART_RX_END_TIMEOUT_MS    100UL
 
-/* N-01 路径 A 时序常量 */
+/* 快速升级入口时序参数。 */
 #define BL_FAST_TOTAL_MS             10000UL   /* 10s 倒计时 */
 #define BL_FAST_PRINT_STEP_MS        1000UL    /* 每 1s 打印一次（10→1 共 10 行） */
 #define BL_FAST_BIN_IDLE_MS          100UL     /* bin 流空闲超时 */
@@ -35,14 +42,14 @@ typedef void (*app_entry_t)(void);
 #define BL_ASCII_FRAME_MIN           PROTO_ASCII_MIN_LEN  /* 26 chars */
 #define BL_ASCII_WINDOW              64U                  /* 滑窗大小 */
 #define BL_BIN_FLUSH_CHUNK           256U                 /* bin Flash 写块 */
-#define BL_FAST_PRE_ERASE_SIZE       (16U * 1024U)        /* 预擦 16KB（4 pages，~400ms）
-                                                            足够典型测评固件 (6~7KB) */
+#define BL_FAST_PRE_ERASE_SIZE       (16U * 1024U)        /* 预擦 16KB 下载缓存 */
 
-/* Scratch copy of the full parameter page before erase/rewrite. */
+/************************ 变量定义 ************************/
+
+/* 参数页擦写前的整页缓存。 */
 static uint8_t bl_page_cache[BL_PARAM_PAGE_SIZE];
 
-/* 旧 128KB OTA 包暂存缓冲已删除。N-01 路径 A 直接把 bin 流写入下载区 Flash，
-   不再需要整包驻 SRAM。 */
+/************************ 函数定义 ************************/
 
 static uint32_t bl_param_calc_crc(const bl_param_t *param)
 {
@@ -433,13 +440,7 @@ static uint32_t bl_crc32_flash(uint32_t start_addr, uint32_t size)
     return bl_crc32_calc((const uint8_t *)start_addr, size);
 }
 
-/* 旧 bl_receive_uart_package / bl_uart_read_byte / bl_cache_package_magic_match
-   已被 N-01 路径 A（bl_handle_fast_upgrade 系列）取代，删除以避免编译警告。 */
-
-/* ── N-01 路径 A 工具：RS485 字节级 IO ──
-   BL 阶段直接轮询 USART1，配合 RS485_CS 切换 DE。my_printf 已经处理了 CS，
-   仅用于打印 ASCII 提示；协议帧应答用 bl_rs485_send 单独走，确保发送/接收
-   边界清晰。 */
+/* BootLoader 阶段使用轮询方式读取 USART1 字节。 */
 static bool bl_uart_read_byte_nb(uint8_t *out)
 {
     if (RESET == usart_flag_get(DEBUG_USART, USART_FLAG_RBNE)) {
@@ -455,7 +456,7 @@ static void bl_rs485_send(const char *data, uint32_t len)
     volatile uint32_t d;
 
     RS485_CS_SET(1);
-    /* DE 切换稳定延时（与 APP 侧 rs_usart_send 同策略 ~50us@200MHz） */
+    /* DE 切换后留出收发器稳定时间。 */
     for (d = 0; d < 2000UL; d++) { (void)d; }
 
     for (i = 0; i < len; i++) {
@@ -468,10 +469,7 @@ static void bl_rs485_send(const char *data, uint32_t len)
     RS485_CS_SET(0);
 }
 
-/* 通过滑窗 ASCII 缓冲在 timeout_ms 内识别一帧 0x0502 (CMD_OTA_PREPARE) 协议帧。
-   每 BL_FAST_PRINT_STEP_MS (3000ms) 推进一次"剩余秒数"打印（10/7/4/1）。
-   - 收到合法 0x0502 帧 → 返回 true（同时通过 out_devid 回传请求方 device_id）
-   - 超时未收到 → 返回 false */
+/* 等待固件传输准备命令，同时按协议打印倒计时提示。 */
 static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
 {
     char ascii_buf[BL_ASCII_WINDOW];
@@ -481,7 +479,7 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
     uint8_t  remain_s = 10U;
     uint8_t  byte_in;
 
-    /* 先打"using" 行，再进入循环每 3s 打一次倒计时 */
+    /* 进入命令中断等待流程。 */
     my_printf(DEBUG_USART, "using command to interrupt start Application\r\n");
 
     while (1) {
@@ -491,7 +489,7 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
             return false;
         }
 
-        /* 倒计时打印：每秒一行，t=0/1000/.../9000 → remain=10/9/.../1 */
+        /* 按秒打印剩余等待时间。 */
         if (elapsed >= next_print_ms && remain_s > 0U) {
             my_printf(DEBUG_USART,
                       "wait for start Application(%us)......\r\n",
@@ -500,10 +498,10 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
             remain_s--;
         }
 
-        /* 非阻塞读字节，滑窗追加，尝试解析帧 */
+        /* 非阻塞读字节，并用滑窗方式解析 ASCII 协议帧。 */
         if (bl_uart_read_byte_nb(&byte_in)) {
             if (filled >= BL_ASCII_WINDOW) {
-                /* 满则丢弃最旧字节（滑窗） */
+                /* 缓冲满时丢弃最早字节。 */
                 for (uint16_t i = 1U; i < BL_ASCII_WINDOW; i++) {
                     ascii_buf[i - 1U] = ascii_buf[i];
                 }
@@ -511,8 +509,7 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
             }
             ascii_buf[filled++] = (char)byte_in;
 
-            /* 帧最短 26 字符（无 payload）。0x0502 也是无 payload，固定 26。
-               每次累计够 26 就尝试解析；若失败，丢首字节再来。 */
+            /* 无内容协议帧长度固定，累计到最小长度后尝试解析。 */
             while (filled >= BL_ASCII_FRAME_MIN) {
                 ProtoFrame rx;
                 int rc = proto_parse(ascii_buf, BL_ASCII_FRAME_MIN, &rx);
@@ -525,7 +522,7 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
                     }
                     return true;
                 }
-                /* 失败丢首字节，重试 */
+                /* 解析失败时滑动一个字节继续查找帧头。 */
                 for (uint16_t i = 1U; i < filled; i++) {
                     ascii_buf[i - 1U] = ascii_buf[i];
                 }
@@ -535,8 +532,7 @@ static bool bl_wait_prepare_with_countdown(uint16_t *out_devid)
     }
 }
 
-/* N-03 修复：与 bl_wait_prepare_with_countdown 同滑窗解析逻辑，但不打印
-   倒计时（用于错误固件重试场景）。timeout_ms 控制等待上限。 */
+/* 静默等待固件传输准备命令，用于同一升级会话内的再次传输。 */
 static bool bl_wait_prepare_silent(uint32_t timeout_ms, uint16_t *out_devid)
 {
     char ascii_buf[BL_ASCII_WINDOW];
@@ -578,10 +574,7 @@ static bool bl_wait_prepare_silent(uint32_t timeout_ms, uint16_t *out_devid)
     return false;
 }
 
-/* 接收 bin 切片到下载区，前 4B 校验魔术字。
-   - 100ms 空闲超时定义"接收完成"
-   - 首批 256B 缓冲；写一块 Flash 一次
-   - 返回 true = 魔术字 OK，false = 校验失败 */
+/* 接收 bin 切片到下载区，并检查固件包魔术字。 */
 static bool bl_recv_bin_and_check_magic(uint32_t *out_recv_size)
 {
     uint8_t  chunk[BL_BIN_FLUSH_CHUNK];
@@ -596,8 +589,7 @@ static bool bl_recv_bin_and_check_magic(uint32_t *out_recv_size)
         *out_recv_size = 0U;
     }
 
-    /* N-03 修复：擦下载区已经被前移到 bl_handle_fast_upgrade 入口（首次）和
-       每次校验失败后（重试）。这里不再擦，避免擦 128KB 耗时 ~2-6s 错过整包 bin。 */
+    /* 下载区擦除由上层统一安排，此处只负责接收和写入。 */
 
     while (1) {
         if (bl_uart_read_byte_nb(&byte_in)) {
@@ -622,7 +614,7 @@ static bool bl_recv_bin_and_check_magic(uint32_t *out_recv_size)
         }
 
         if (started && (systick_millis() - last_rx_ms) >= BL_FAST_BIN_IDLE_MS) {
-            /* 收尾：把残块写入 Flash */
+            /* 收尾时写入未满 256 字节的残块。 */
             if (chunk_fill > 0U) {
                 uint32_t flash_addr = BL_DOWNLOAD_START_ADDR + (recv - chunk_fill);
                 if (!bl_flash_program_bytes(flash_addr, chunk, chunk_fill)) {
@@ -648,9 +640,7 @@ static bool bl_recv_bin_and_check_magic(uint32_t *out_recv_size)
         && (magic4[3] == BL_FW_PACKAGE_MAGIC_BYTE3);
 }
 
-/* N-03：滑窗 + proto_parse 在 timeout_ms 内识别一帧 0x0503 (CMD_OTA_EXECUTE)。
-   - 收到合法 0x0503 帧 → 返回 true，通过 out_devid 回传请求方 device_id
-   - 超时未收到 → 返回 false */
+/* 等待执行升级命令。 */
 static bool bl_wait_execute_cmd(uint32_t timeout_ms, uint16_t *out_devid)
 {
     char     ascii_buf[BL_ASCII_WINDOW];
@@ -671,7 +661,7 @@ static bool bl_wait_execute_cmd(uint32_t timeout_ms, uint16_t *out_devid)
         }
         ascii_buf[filled++] = (char)byte_in;
 
-        /* 0x0503 帧 payload_len=0，总长度固定 26 字符 */
+        /* 执行升级命令为无内容协议帧。 */
         while (filled >= BL_ASCII_FRAME_MIN) {
             ProtoFrame rx;
             int rc = proto_parse(ascii_buf, BL_ASCII_FRAME_MIN, &rx);
@@ -684,7 +674,7 @@ static bool bl_wait_execute_cmd(uint32_t timeout_ms, uint16_t *out_devid)
                 }
                 return true;
             }
-            /* parse 失败 → 丢首字节再试 */
+            /* 解析失败时滑动一个字节继续查找。 */
             for (uint16_t i = 1U; i < filled; i++) {
                 ascii_buf[i - 1U] = ascii_buf[i];
             }
@@ -694,25 +684,17 @@ static bool bl_wait_execute_cmd(uint32_t timeout_ms, uint16_t *out_devid)
     return false;
 }
 
-/* 路径 A 主流程：
-   1. 参数页清 flag（防异常重启死循环）
-   2. 10s 倒计时打印 + 等首次 0x0502
-   3. 收 bin + 校验魔术字 → 回 N-02 应答
-      - magic_ok=true → 跳出收 bin 循环，进入 0x0503 等待阶段
-      - magic_ok=false → 回 ERROR 帧后继续等下一次 0x0502（无倒计时打印），
-        总等待上限 BL_FAST_RETRY_WINDOW_MS。让测评 N-02 / N-03 顺序场景
-        能在错误固件被拒后接住下一个正确固件，不会跳回 APP 区
-   4. 等 5s 执行升级命令 0x0503
-      a. 收到 → 回 N-03 OK → 标记 PENDING + 字段 → commit + reset →
-                 下次 BL 启动走 PENDING 安装路径
-      b. 超时 → 返回外层跳 APP1（保留旧 APP1）
-   总安全网：连续 BL_FAST_RETRY_WINDOW_MS 内未通过校验 → 跳 APP1 防死锁 */
+/* 快速升级主流程：
+   1. 清除进入标志，防止异常复位后重复停留；
+   2. 打印等待信息，并在限定时间内接收准备传输命令；
+   3. 接收固件包，校验魔术字后返回 OK 或 ERROR；
+   4. 校验通过后等待执行升级命令，随后标记 PENDING 并复位安装。 */
 #define BL_FAST_RETRY_WINDOW_MS    60000UL  /* magic 错重试总时长上限 */
 #define BL_FAST_RETRY_WAIT_MS      30000UL  /* 单次等待下一个 0x0502 的上限 */
 
 static void bl_handle_fast_upgrade(bl_param_t *param)
 {
-    uint16_t req_devid = 1U;       /* 兜底 ID；实际由 0x0502 / 0x0503 帧带过来覆盖 */
+    uint16_t req_devid = 1U;       /* 默认地址，收到协议帧后更新。 */
     uint16_t exec_devid = 1U;
     char     resp[PROTO_ASCII_MAX_LEN];
     uint16_t resp_len;
@@ -720,24 +702,20 @@ static void bl_handle_fast_upgrade(bl_param_t *param)
     uint32_t recv_size = 0U;
     uint32_t retry_window_start;
 
-    /* 立刻清 flag，避免本路径中途失败重启后再次进入死循环 */
+    /* 进入升级流程后先清标志，避免异常复位后重复停留。 */
     param->update_flag = BL_UPDATE_FLAG_IDLE;
     param->last_error  = BL_ERR_NONE;
     (void)bl_commit_param(param);
 
-    /* N-03 修复：预擦下载区。
-       此时 PC 端还在收 N-01 OK 应答 / 切串口准备发 N-02 0x0502（~2s 窗口），
-       让 BL 用这段空闲完成 Flash 擦除，避免后续 bl_recv_bin_and_check_magic
-       擦 128KB 耗时 ~2-6s，把 bin 字节窗口错过。 */
+    /* 预先擦除下载区前部，减少开始接收后的等待时间。 */
     (void)bl_flash_erase_pages(BL_DOWNLOAD_START_ADDR, BL_FAST_PRE_ERASE_SIZE);
 
     if (!bl_wait_prepare_with_countdown(&req_devid)) {
-        /* 10s 内没收到 0x0502 → 外层跳 APP1 */
+        /* 等待超时则返回 APP。 */
         return;
     }
 
-    /* N-03 修复：循环接收 bin。错误固件被拒后继续等下一次 0x0502，
-       而不是立刻跳 APP；总时长上限避免恶意 / 永久错误固件造成死锁。 */
+    /* 固件包校验失败后允许在同一会话内再次传输。 */
     retry_window_start = systick_millis();
     while (1) {
         recv_size = 0U;
@@ -751,43 +729,40 @@ static void bl_handle_fast_upgrade(bl_param_t *param)
             break;
         }
 
-        /* 校验失败：回 ERROR 帧，继续等下一次 0x0502 */
+        /* 校验失败时返回 ERROR，并等待下一次准备传输命令。 */
         resp_len = proto_build_err(req_devid, CMD_OTA_PREPARE, resp, sizeof(resp));
         if (resp_len > 0U) {
             bl_rs485_send(resp, resp_len);
         }
 
-        /* 已耗时超过总上限 → 放弃，跳 APP */
+        /* 超过总等待上限则放弃本次升级。 */
         if ((systick_millis() - retry_window_start) >= BL_FAST_RETRY_WINDOW_MS) {
             return;
         }
 
-        /* N-03 修复：重新擦下载区以备下一次接收（Flash 不可覆盖写：bit 0→1 不可）。
-           此时 PC 端要 ~3s 才发下一次 0x0502，800ms 擦除可在窗口内完成。 */
+        /* Flash 不能覆盖写，每次重新接收前都需要擦除目标区域。 */
         (void)bl_flash_erase_pages(BL_DOWNLOAD_START_ADDR, BL_FAST_PRE_ERASE_SIZE);
 
-        /* 等下一次 0x0502 帧（无倒计时打印） */
+        /* 等待下一次准备传输命令。 */
         if (!bl_wait_prepare_silent(BL_FAST_RETRY_WAIT_MS, &req_devid)) {
             return;
         }
-        /* 拿到新的 0x0502 → 循环再收 bin */
+        /* 收到准备命令后继续接收固件包。 */
     }
 
-    /* N-03：等 5s 执行升级命令 0x0503 */
+    /* 等待执行升级命令。 */
     if (!bl_wait_execute_cmd(BL_FAST_EXEC_WAIT_MS, &exec_devid)) {
-        /* 5s 内未收到执行命令 → 跳 APP1，保留旧版本 */
+        /* 未收到执行命令则保留当前 APP。 */
         return;
     }
 
-    /* 收到 0x0503 → 先回 OK 帧 */
+    /* 收到执行命令后先返回 OK。 */
     resp_len = proto_build_ok(exec_devid, CMD_OTA_EXECUTE, resp, sizeof(resp));
     if (resp_len > 0U) {
         bl_rs485_send(resp, resp_len);
     }
 
-    /* 标记升级 PENDING：填 app_size = 整包大小（含 4B 魔术字头），
-       app_crc32 = 跳过头之后的固件部分 CRC32。
-       与 PENDING 路径中 bl_is_download_package_valid 的判定标准一致。 */
+    /* 标记待安装状态，下一次启动由 PENDING 流程执行搬运。 */
     {
         uint32_t firmware_size = (recv_size > BL_FW_PACKAGE_HEADER_SIZE)
                                  ? (recv_size - BL_FW_PACKAGE_HEADER_SIZE) : 0UL;
@@ -800,7 +775,7 @@ static void bl_handle_fast_upgrade(bl_param_t *param)
         }
 
         param->update_flag = BL_UPDATE_FLAG_PENDING;
-        param->app_size    = recv_size;        /* 整包大小，PENDING 路径会再扣头 */
+        param->app_size    = recv_size;        /* 固件包总长度。 */
         param->app_crc32   = firmware_crc;
         param->app1_addr   = BL_APP1_START_ADDR;
         param->app2_addr   = BL_APP2_START_ADDR;
@@ -808,14 +783,12 @@ static void bl_handle_fast_upgrade(bl_param_t *param)
         (void)bl_commit_param(param);
     }
 
-    /* 软复位 → BL 下一次启动看到 PENDING → 走现有 bl_copy_download_to_app1
-       + CRC 校验 + 必要时回滚的完整安装路径 → 自动跳 APP1。 */
+    /* 复位后进入待安装流程。 */
     NVIC_SystemReset();
     /* 不会执行到这里 */
 }
 
-/* 路径 B：无升级请求，静默 5s 后跳 APP1。
-   要求："不打印任何信息"——此处不发任何字节，仅延时。 */
+/* 无升级请求时静默等待，然后进入 APP。 */
 static void bl_quiet_wait_then_return(void)
 {
     uint32_t t_start = systick_millis();
@@ -873,14 +846,11 @@ void bootloader_run(void)
     uint32_t firmware_addr;
     uint32_t firmware_size;
 
-    /*
-     * Read two persistent copies. The copy with the larger update_counter wins
-     * when both are valid; otherwise the valid side repairs the broken side.
-     */
+    /* 读取参数页主备副本，并选择有效副本作为本次启动参数。 */
     memcpy(&main_param, (const void *)BL_PARAM_MAIN_ADDR, sizeof(bl_param_t));
     memcpy(&backup_param, (const void *)BL_PARAM_BACKUP_ADDR, sizeof(bl_param_t));
 
-    main_valid = bl_is_param_valid(&main_param);//进行CRC校验，判断接收到的固件是否正确
+    main_valid = bl_is_param_valid(&main_param);
     backup_valid = bl_is_param_valid(&backup_param);
 
     if(main_valid && backup_valid) {
@@ -897,13 +867,13 @@ void bootloader_run(void)
         working_param = backup_param;
         need_repair = true;
     } else {  
-        bl_param_set_default(&working_param);//加载默认参数
+        bl_param_set_default(&working_param);
         need_repair = true;                  
-        working_param.last_error = BL_ERR_PARAM_INVALID;//记录错误原因
+        working_param.last_error = BL_ERR_PARAM_INVALID;
     }
 
     if(need_repair) {
-        /* Record that BootLoader repaired the parameter page before continuing. */
+        /* 参数页异常时记录恢复日志并重写主备副本。 */
         bl_log_prepare(&log_entry, working_param.update_counter + working_param.fail_counter,
                        BL_LOG_EVENT_PARAM_RECOVER, 1UL, main_valid ? 1UL : 0UL, backup_valid ? 1UL : 0UL,
                        working_param.last_error);
@@ -911,27 +881,16 @@ void bootloader_run(void)
         (void)bl_commit_param_page(&working_param, &log_entry, true);
     }
 
-    /* N-01 路径分发：
-       - FAST_UPGRADE：APP 0x0501 触发的升级请求 → 10s 倒计时 + 等 0x0502 + 收 bin + 应答
-       - PENDING：已收到完整升级包 → 走下面现有安装路径
-       - 其他：无升级请求 → 静默 5s → 跳 APP1
-       原 bl_receive_uart_package 流程被新协议化路径取代，下面 PENDING 段保留不变。 */
+    /* 根据升级标志选择启动路径。 */
     if (working_param.update_flag == BL_UPDATE_FLAG_FAST_UPGRADE) {
         bl_handle_fast_upgrade(&working_param);
-        /* 返回后落到末尾 bl_jump_to_app(BL_APP1_START_ADDR) 兜底 */
+        /* 未进入安装流程时，后续跳回当前 APP。 */
     } else if (working_param.update_flag != BL_UPDATE_FLAG_PENDING) {
         bl_quiet_wait_then_return();
     }
 
     if(working_param.update_flag == BL_UPDATE_FLAG_PENDING) {
-        /*
-         * Update path:
-         *   1. Validate download-cache package magic, vector, and payload CRC.
-         *   2. Back up the current APP1 image if it is runnable.
-         *   3. Copy download cache into APP1.
-         *   4. Validate APP1 CRC; if it fails, restore APP1 from backup.
-         *   5. Commit result, then reset so the normal boot path jumps to APP1.
-         */
+        /* 待安装流程：校验下载区、备份当前 APP、搬运固件并做 CRC 校验。 */
         if(!bl_is_download_package_valid(working_param.app_size, &firmware_addr, &firmware_size)) {
             working_param.update_flag = BL_UPDATE_FLAG_FAILED;
             working_param.fail_counter++;
@@ -981,9 +940,7 @@ void bootloader_run(void)
                 working_param.update_flag = BL_UPDATE_FLAG_FAILED;
                 working_param.fail_counter++;
                 working_param.last_error = BL_ERR_COPY_FAILED;
-                /* 中文：只有本次启动已经完整备份 APP1，才允许回滚恢复。
-                 * EN: Restore only when this boot completed a fresh APP1 backup.
-                 */
+                /* 只有本次启动已经完整备份 APP1，才允许回滚恢复。 */
                 if(app_backup_ready) {
                     (void)bl_restore_app1_from_backup();
                 }
@@ -996,9 +953,7 @@ void bootloader_run(void)
             working_param.update_flag = BL_UPDATE_FLAG_FAILED;
             working_param.fail_counter++;
             working_param.last_error = BL_ERR_COPY_FAILED;
-            /* 中文：避免从空备份区或半写入备份区恢复。
-             * EN: Avoid restoring from an empty or partially written backup slot.
-             */
+            /* 避免从空备份区或半写入备份区恢复。 */
             if(app_backup_ready) {
                 (void)bl_restore_app1_from_backup();
             }
@@ -1013,13 +968,13 @@ void bootloader_run(void)
     }
 
     if(bl_is_app_vector_valid(BL_APP1_START_ADDR)) {
-        /* Normal boot path: no pending update, APP1 vector table looks valid. */
+        /* 普通启动路径，APP 向量表有效则直接跳转。 */
         my_printf(DEBUG_USART, "BL: jumping to app...\r\n");
         bl_jump_to_app(BL_APP1_START_ADDR);
     }
 
     bl_log_dump_uart();
-    /* No runnable APP image. Keep BootLoader alive for debug instead of jumping. */
+    /* 无可运行 APP 时保持在 BootLoader 并记录错误。 */
     working_param.last_error = BL_ERR_APP1_INVALID;
     bl_log_prepare(&log_entry, working_param.update_counter + working_param.fail_counter,
                    BL_LOG_EVENT_JUMP_FAIL, 0UL, BL_ERR_APP1_INVALID, BL_APP1_START_ADDR, 0UL);

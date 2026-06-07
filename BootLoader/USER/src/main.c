@@ -1,20 +1,26 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2026/04/29
-* Note:
-*/
+/************************************************************
+ * 版权：2025CIMC Copyright。
+ * 文件：main.c
+ * 作者: Lingyu Meng
+ * 平台: 2025CIMC IHD-V04
+ * 版本: Lingyu Meng     2025/2/16     V0.01    original
+************************************************************/
+
+/************************* 头文件 *************************/
+
 #include <string.h>
 #include "mcu_cimc_gd32f470vet6.h"
 #include "oled.h"
 #include "bl_core.h"
 #include "bl_param.h"
 
+/************************* 宏定义 *************************/
+
 #define TEAM_ID_STR  "2026834095"
 
-/* baud_code → 实际波特率值；与 APP 端 sys_baudrate_code_to_value 严格一致。
-   非法码 / 0 / 0xFFFFFFFF 都返回 0，调用方据此走默认。 */
+/************************ 函数定义 ************************/
+
+/* 将参数区保存的波特率编号转换为实际波特率。 */
 static uint32_t bl_baud_code_to_value(uint32_t code)
 {
     switch (code) {
@@ -26,9 +32,7 @@ static uint32_t bl_baud_code_to_value(uint32_t code)
     }
 }
 
-/* 从 BL 参数页主备两份中取出 app_baud_code，把 USART1 切到该波特率。
-   - 参数页 magic/tail 任一不匹配 → 保持 bsp_usart_init 默认 19200
-   - app_baud_code 非法 → 同上 */
+/* 从 BootLoader 参数页恢复 APP 当前使用的 RS485 波特率。 */
 static void bl_apply_persistent_baud(void)
 {
     bl_param_t p;
@@ -57,14 +61,10 @@ int main(void)
 {
     systick_config();
     bsp_usart_init();
-    /* N-全套：读 BL 参数页 app_baud_code，把 USART1 切到 APP 当前波特率，
-       让 PC↔BL 通讯不受 M-01 影响。必须在 bsp_oled_init 之前完成，避免
-       USART 切换过程中夹杂其它干扰。 */
+    /* 串口先按 APP 参数恢复，再初始化显示，保证通信与显示互不干扰。 */
     bl_apply_persistent_baud();
 
-    /* OLED：BL 阶段始终显示 "队伍号 + Bootloader"。
-       SSD1306 上电后需要完整 init 序列，复位（非掉电）情况下 APP 已经写过
-       显存可保留，但 BL 自己 init 一次更稳健，避免冷启动黑屏。 */
+    /* BootLoader 阶段固定显示队伍号和运行状态。 */
     bsp_oled_init();
     OLED_Init();
     OLED_Clear();
@@ -76,3 +76,5 @@ int main(void)
     while(1) {
     }
 }
+
+/****************************End*****************************/

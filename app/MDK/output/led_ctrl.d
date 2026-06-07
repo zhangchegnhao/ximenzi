@@ -2,7 +2,7 @@
 .\output\led_ctrl.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\led_ctrl.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\led_ctrl.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\led_ctrl.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\led_ctrl.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\led_ctrl.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\led_ctrl.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\led_ctrl.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\led_ctrl.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\led_ctrl.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\led_ctrl.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\led_ctrl.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\led_ctrl.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\led_ctrl.o: ..\USER\inc\systick.h
 .\output\led_ctrl.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\led_ctrl.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\led_ctrl.o: ..\Driver\Components\oled\oled.h
 .\output\led_ctrl.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,9 +92,9 @@
 .\output\led_ctrl.o: ..\Function\APP\btn_app.h
 .\output\led_ctrl.o: ..\Function\APP\scheduler.h
 .\output\led_ctrl.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\led_ctrl.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\led_ctrl.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\led_ctrl.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\led_ctrl.o: ..\Function\sysFunction\sys_report.h

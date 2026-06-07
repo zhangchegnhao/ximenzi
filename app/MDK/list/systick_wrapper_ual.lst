@@ -80,10 +80,10 @@ ARM Macro Assembler    Page 2
    47 00000020                 END
 Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M4.fp.sp --apcs=
 interwork --depend=.\output\systick_wrapper_ual.d -o.\output\systick_wrapper_ua
-l.o -ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include 
---predefine="__MICROLIB SETA 1" --predefine="__UVISION_VERSION SETA 541" --pred
-efine="GD32F470 SETA 1" --list=.\list\systick_wrapper_ual.lst ..\PACK\perf_coun
-ter-2.3.3\systick_wrapper_ual.s
+l.o -ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Inclu
+de --predefine="__MICROLIB SETA 1" --predefine="__UVISION_VERSION SETA 541" --p
+redefine="GD32F470 SETA 1" --list=.\list\systick_wrapper_ual.lst ..\PACK\perf_c
+ounter-2.3.3\systick_wrapper_ual.s
 
 
 

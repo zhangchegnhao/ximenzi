@@ -2,7 +2,7 @@
 .\output\main.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\main.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\main.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\main.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\main.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\main.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\main.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\main.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\main.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\main.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\main.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\main.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\main.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\main.o: ..\USER\inc\systick.h
 .\output\main.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\main.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\main.o: ..\Driver\Components\oled\oled.h
 .\output\main.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,11 +92,11 @@
 .\output\main.o: ..\Function\APP\btn_app.h
 .\output\main.o: ..\Function\APP\scheduler.h
 .\output\main.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\main.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\main.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\main.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\main.o: ..\Function\sysFunction\sys_storage.h
 .\output\main.o: ..\Function\sysFunction\sys_alarm.h
 .\output\main.o: ..\Function\sysFunction\sys_baudrate.h

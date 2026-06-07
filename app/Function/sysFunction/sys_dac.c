@@ -13,8 +13,7 @@ void sys_dac_set_raw(uint16_t raw)
     if (raw > SYS_DAC_RAW_MAX) raw = SYS_DAC_RAW_MAX;
     s_dac_raw = raw;
     dac_data_set(DAC0, DAC_OUT0, DAC_ALIGN_12B_R, raw);
-    /* F-02：DAC 持久化。sys_storage 加载阶段的 restore 用 sys_dac_restore_raw，
-       内部 s_loading 守卫阻止反向回写，不会无限递归。 */
+    /* DAC 输出值写入持久化参数。 */
     sys_storage_save();
 }
 

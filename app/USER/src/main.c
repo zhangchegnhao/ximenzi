@@ -1,10 +1,5 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2025/05/15
-* Note:
-*/
+/************************* 头文件 *************************/
+
 #include "mcu_cimc_gd32f470vet6.h"
 #include "sys_storage.h"
 #include "sys_alarm.h"
@@ -14,13 +9,14 @@
 #include "bl_partition.h"
 #include "ota_uart.h"
 
+/************************ 执行函数 ************************/
+
 int main(void)
 {
 #ifdef __FIRMWARE_VERSION_DEFINE
     uint32_t fw_ver = 0;
 #endif
-    /* APP 运行在 APP1 分区，需把向量表偏移指到 APP1 起始地址，
-       否则启动后中断仍跳到 0x08000000 的 BootLoader 向量表。 */
+    /* APP 位于独立分区，启动后先重定位中断向量表。 */
     SCB->VTOR = BL_APP1_START_ADDR;
     __DSB();
 
@@ -38,8 +34,7 @@ int main(void)
     bsp_gd25qxx_init();
     bsp_usart_all_init();
 
-    /* OTA 接收状态与 32KB ringbuffer 必须在 USART1 IRQ 喂数据前初始化，
-       否则首次 IDLE 中断的 ring_buffer_write 会越界访问。 */
+    /* 串口升级缓存先于中断接收状态启用，避免首次接收时缓冲区未初始化。 */
     ota_uart_reset_state();
 
     my_printf(DEBUG_USART, "BOOT: start\r\n");
@@ -81,10 +76,9 @@ int main(void)
     sys_storage_init();
     sys_alarm_init();
     sys_ota_init();
-    /* M-01: 用持久化 baud_code 覆盖 BSP 默认 19200（bsp_usart_all_init 已先执行） */
+    /* 按持久化参数恢复 RS485 波特率。 */
     sys_baudrate_apply(sys_device_get_baudrate_code());
-    /* M-01 加固：等待 RS485 总线 idle 沉淀 + 让 PC 端有时间切换串口波特率，
-       防止 A-03 上电心跳赶在 PC 切完前发出，导致 PC 收到 '?' 杂波。 */
+    /* 波特率切换后给总线留出稳定时间。 */
     delay_ms(100);
 
     scheduler_init();
@@ -92,6 +86,8 @@ int main(void)
         scheduler_run();
     }
 }
+
+/*********************** printf 重定向 *********************/
 
 #ifdef GD_ECLIPSE_GCC
 /* retarget the C library printf function to the USART, in Eclipse GCC environment */
@@ -110,3 +106,5 @@ int fputc(int ch, FILE *f)
     return ch;
 }
 #endif /* GD_ECLIPSE_GCC */
+
+/****************************End*****************************/

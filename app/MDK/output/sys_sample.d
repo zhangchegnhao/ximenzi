@@ -1,6 +1,6 @@
 .\output\sys_sample.o: ..\Function\sysFunction\sys_sample.c
 .\output\sys_sample.o: ..\Function\sysFunction\sys_sample.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\sys_sample.o: ..\Function\sysFunction\sys_param.h
 .\output\sys_sample.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\sys_sample.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
@@ -63,7 +63,7 @@
 .\output\sys_sample.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\sys_sample.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\sys_sample.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\sys_sample.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\sys_sample.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\sys_sample.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -72,7 +72,7 @@
 .\output\sys_sample.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\sys_sample.o: ..\USER\inc\systick.h
 .\output\sys_sample.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\sys_sample.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\sys_sample.o: ..\Driver\Components\oled\oled.h
 .\output\sys_sample.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -94,8 +94,8 @@
 .\output\sys_sample.o: ..\Function\APP\btn_app.h
 .\output\sys_sample.o: ..\Function\APP\scheduler.h
 .\output\sys_sample.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\sys_sample.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\sys_sample.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\sys_sample.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

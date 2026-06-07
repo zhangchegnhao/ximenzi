@@ -227,9 +227,7 @@ int sys_alarm_get_record(uint16_t idx, SysAlarmRecord *out)
 
 void sys_alarm_clear_all(void)
 {
-    /* I-04 修复：仅清空 Flash 记录，保留当前通道"是否已过阈"防抖状态。
-       若清零 s_was_over[]，那么已经过阈的通道在下一个 tick 会被视为新上升沿，
-       立刻把刚清掉的记录重新写回，导致 0x0602 查询又看见告警。 */
+    /* 仅清空 Flash 记录，保留当前越限状态，避免清除后立即重复记入同一告警。 */
     spi_flash_sector_erase(ALARM_FLASH_ADDR);
     s_count = 0U;
 }

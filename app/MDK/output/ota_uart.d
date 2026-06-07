@@ -2,7 +2,7 @@
 .\output\ota_uart.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\ota_uart.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\ota_uart.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\ota_uart.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\ota_uart.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\ota_uart.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\ota_uart.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\ota_uart.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\ota_uart.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\ota_uart.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\ota_uart.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\ota_uart.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\ota_uart.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\ota_uart.o: ..\USER\inc\systick.h
 .\output\ota_uart.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\ota_uart.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\ota_uart.o: ..\Driver\Components\oled\oled.h
 .\output\ota_uart.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,11 +92,11 @@
 .\output\ota_uart.o: ..\Function\APP\btn_app.h
 .\output\ota_uart.o: ..\Function\APP\scheduler.h
 .\output\ota_uart.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\ota_uart.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\ota_uart.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\ota_uart.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\ota_uart.o: ..\Protocol\ota_uart\ota_uart.h
 .\output\ota_uart.o: ..\Protocol\ringbuffer\ring_buffer.h
 .\output\ota_uart.o: ..\common\bl_partition.h

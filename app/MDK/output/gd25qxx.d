@@ -2,7 +2,7 @@
 .\output\gd25qxx.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\gd25qxx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\gd25qxx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\gd25qxx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\gd25qxx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\gd25qxx.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\gd25qxx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\gd25qxx.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\gd25qxx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\gd25qxx.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\gd25qxx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\gd25qxx.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\gd25qxx.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\gd25qxx.o: ..\USER\inc\systick.h
 .\output\gd25qxx.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\gd25qxx.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\gd25qxx.o: ..\Driver\Components\oled\oled.h
 .\output\gd25qxx.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,8 +92,8 @@
 .\output\gd25qxx.o: ..\Function\APP\btn_app.h
 .\output\gd25qxx.o: ..\Function\APP\scheduler.h
 .\output\gd25qxx.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\gd25qxx.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\gd25qxx.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\gd25qxx.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

@@ -1,8 +1,8 @@
 .\output\lfs_port.o: ..\Driver\Components\gd25qxx\lfs_port.c
 .\output\lfs_port.o: ..\Driver\Components\gd25qxx\lfs_port.h
 .\output\lfs_port.o: ..\Driver\Components\gd25qxx\lfs.h
-.\output\lfs_port.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
-.\output\lfs_port.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\lfs_port.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\lfs_port.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
 .\output\lfs_port.o: ..\Driver\Components\gd25qxx\gd25qxx.h
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\lfs_port.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
@@ -64,11 +64,11 @@
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\lfs_port.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\lfs_port.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\lfs_port.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\lfs_port.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\lfs_port.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\lfs_port.o: ..\Driver\Libraries\Include\gd32f4xx_tli.h
 .\output\lfs_port.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\lfs_port.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\lfs_port.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

@@ -2,7 +2,7 @@
 .\output\oled_app.o: ..\Driver\Components\bsp\mcu_cimc_gd32f470vet6.h
 .\output\oled_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled_app.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\core_cm4.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
 .\output\oled_app.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_version.h
 .\output\oled_app.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_compiler.h
 .\output\oled_app.o: ..\CMSIS\CMSIS_5\CMSIS\Core\Include\cmsis_armcc.h
@@ -61,7 +61,7 @@
 .\output\oled_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled_app.o: ..\Driver\Libraries\Include\gd32f4xx_enet.h
 .\output\oled_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\output\oled_app.o: ..\Driver\Libraries\Include\gd32f4xx_exmc.h
 .\output\oled_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled_app.o: ..\Driver\Libraries\Include\gd32f4xx_ipa.h
@@ -70,7 +70,7 @@
 .\output\oled_app.o: ..\Driver\Device\GD32F4xx\Include\gd32f4xx.h
 .\output\oled_app.o: ..\USER\inc\systick.h
 .\output\oled_app.o: ..\Driver\Components\ebtn\ebtn.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
 .\output\oled_app.o: ..\Driver\Components\ebtn\bit_array.h
 .\output\oled_app.o: ..\Driver\Components\oled\oled.h
 .\output\oled_app.o: ..\Driver\Components\gd25qxx\gd25qxx.h
@@ -92,9 +92,9 @@
 .\output\oled_app.o: ..\Function\APP\btn_app.h
 .\output\oled_app.o: ..\Function\APP\scheduler.h
 .\output\oled_app.o: ..\PACK\perf_counter-2.3.3\perf_counter.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stdbool.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
 .\output\oled_app.o: ..\PACK\perf_counter-2.3.3\perfc_port_default.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stdarg.h
-.\output\oled_app.o: D:\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+.\output\oled_app.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
 .\output\oled_app.o: ..\Function\sysFunction\sys_report.h
