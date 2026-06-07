@@ -1,14 +1,13 @@
 Dependencies for Project 'Project', Target 'McuSTUDIO_F470VET6': (DO NOT MODIFY !)
-CompilerVersion: 5060750::V5.06 update 6 (build 750)::ARMCC
-F (..\USER\src\gd32f4xx_it.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_it.o --omf_browse .\output\gd32f4xx_it.crf --depend .\output\gd32f4xx_it.d)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\USER\src\gd32f4xx_it.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_it.o --omf_browse .\output\gd32f4xx_it.crf --depend .\output\gd32f4xx_it.d)
 I (..\USER\inc\gd32f4xx_it.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -17,17 +16,16 @@ I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
 I (..\USER\inc\main.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A241E5C)
-F (..\USER\src\main.c)(0x6A24D9D2)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\main.o --omf_browse .\output\main.crf --depend .\output\main.d)
-I (D:\keil\ARM\ARMCC\include\string.h)(0x599ECD2C)
-I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAD)
+I (..\USER\inc\systick.h)(0x6A241E5E)
+F (..\USER\src\main.c)(0x6A2534B3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\main.o --omf_browse .\output\main.crf --depend .\output\main.d)
+I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAE)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -35,25 +33,24 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A241E5C)
+I (..\USER\inc\systick.h)(0x6A241E5E)
 I (..\Driver\USART\usart_app.h)(0x6A2138EA)
-I (D:\keil\ARM\ARMCC\include\stddef.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdlib.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdarg.h)(0x599ECD2A)
-I (D:\keil\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
-I (..\Driver\OLED\oled.h)(0x6A24CB59)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Driver\OLED\oled.h)(0x6A24CB5A)
 I (..\Function\BootLoader\bl_core.h)(0x6A2138EA)
-I (..\Function\Parameter\bl_param.h)(0x6A24D998)
-I (D:\keil\ARM\ARMCC\include\stdbool.h)(0x599ECD2E)
-I (..\Function\Parameter\bl_partition.h)(0x6A241A07)
-F (..\USER\src\systick.c)(0x6A241E5B)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\systick.o --omf_browse .\output\systick.crf --depend .\output\systick.d)
+I (..\Function\Parameter\bl_param.h)(0x6A24D99A)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
+I (..\Function\Parameter\bl_partition.h)(0x6A241A08)
+F (..\USER\src\systick.c)(0x6A241E5C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\systick.o --omf_browse .\output\systick.crf --depend .\output\systick.d)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -61,20 +58,19 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A241E5C)
-F (..\Function\Parameter\bl_param.h)(0x6A24D998)()
-F (..\Function\Parameter\bl_partition.h)(0x6A241A07)()
-F (..\Function\BootLoader\bl_core.c)(0x6A24E1C6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\bl_core.o --omf_browse .\output\bl_core.crf --depend .\output\bl_core.d)
-I (D:\keil\ARM\ARMCC\include\stdbool.h)(0x599ECD2E)
-I (D:\keil\ARM\ARMCC\include\stddef.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\string.h)(0x599ECD2C)
+I (..\USER\inc\systick.h)(0x6A241E5E)
+F (..\Function\Parameter\bl_param.h)(0x6A24D99A)()
+F (..\Function\Parameter\bl_partition.h)(0x6A241A08)()
+F (..\Function\BootLoader\bl_core.c)(0x6A25372D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\bl_core.o --omf_browse .\output\bl_core.crf --depend .\output\bl_core.d)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdbool.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -84,27 +80,26 @@ I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
 I (..\Function\BootLoader\bl_core.h)(0x6A2138EA)
 I (..\Function\BootLoader\bl_config.h)(0x6A2138EA)
-I (..\Function\Parameter\bl_partition.h)(0x6A241A07)
-I (..\Function\Parameter\bl_param.h)(0x6A24D998)
-I (..\Protocol\bl_crc32.h)(0x6A2417B4)
-I (..\Protocol\bl_package.h)(0x6A241C32)
-I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAD)
-I (..\USER\inc\systick.h)(0x6A241E5C)
+I (..\Function\Parameter\bl_partition.h)(0x6A241A08)
+I (..\Function\Parameter\bl_param.h)(0x6A24D99A)
+I (..\Protocol\bl_crc32.h)(0x6A2417B6)
+I (..\Protocol\bl_package.h)(0x6A241C34)
+I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAE)
+I (..\USER\inc\systick.h)(0x6A241E5E)
 I (..\Driver\USART\usart_app.h)(0x6A2138EA)
-I (D:\keil\ARM\ARMCC\include\stdlib.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdarg.h)(0x599ECD2A)
-I (D:\keil\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
-I (..\Protocol\proto_frame.h)(0x6A24C029)
-I (..\Protocol\proto_cmd.h)(0x6A24C029)
-F (..\Driver\BSP\mcu_cimc_gd32f470vet6.c)(0x6A24CBCB)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\mcu_cimc_gd32f470vet6.o --omf_browse .\output\mcu_cimc_gd32f470vet6.crf --depend .\output\mcu_cimc_gd32f470vet6.d)
-I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAD)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Protocol\proto_frame.h)(0x6A25380F)
+I (..\Protocol\proto_cmd.h)(0x6A24C02A)
+F (..\Driver\BSP\mcu_cimc_gd32f470vet6.c)(0x6A24CBCC)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\mcu_cimc_gd32f470vet6.o --omf_browse .\output\mcu_cimc_gd32f470vet6.crf --depend .\output\mcu_cimc_gd32f470vet6.d)
+I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAE)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -112,25 +107,24 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A241E5C)
+I (..\USER\inc\systick.h)(0x6A241E5E)
 I (..\Driver\USART\usart_app.h)(0x6A2138EA)
-I (D:\keil\ARM\ARMCC\include\stddef.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdlib.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdarg.h)(0x599ECD2A)
-I (D:\keil\ARM\ARMCC\include\string.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
-I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF6)
-I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF6)
-F (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAD)()
-F (..\Driver\USART\usart_app.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\usart_app.o --omf_browse .\output\usart_app.crf --depend .\output\usart_app.d)
-I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAD)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF8)
+I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF8)
+F (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAE)()
+F (..\Driver\USART\usart_app.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\usart_app.o --omf_browse .\output\usart_app.crf --depend .\output\usart_app.d)
+I (..\Driver\BSP\mcu_cimc_gd32f470vet6.h)(0x6A24CBAE)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -138,97 +132,92 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\USER\inc\systick.h)(0x6A241E5C)
+I (..\USER\inc\systick.h)(0x6A241E5E)
 I (..\Driver\USART\usart_app.h)(0x6A2138EA)
-I (D:\keil\ARM\ARMCC\include\stddef.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdlib.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdarg.h)(0x599ECD2A)
-I (D:\keil\ARM\ARMCC\include\string.h)(0x599ECD2C)
-I (D:\keil\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
 F (..\Driver\USART\usart_app.h)(0x6A2138EA)()
-F (..\Protocol\bl_crc32.c)(0x6A2417B4)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\bl_crc32.o --omf_browse .\output\bl_crc32.crf --depend .\output\bl_crc32.d)
-I (..\Protocol\bl_crc32.h)(0x6A2417B4)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-F (..\Protocol\bl_crc32.h)(0x6A2417B4)()
-F (..\Protocol\bl_package.h)(0x6A241C32)()
-F (..\Protocol\proto_crc.c)(0x6A24C029)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\proto_crc.o --omf_browse .\output\proto_crc.crf --depend .\output\proto_crc.d)
-I (..\Protocol\proto_crc.h)(0x6A24C028)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-F (..\Protocol\proto_frame.c)(0x6A24C029)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\proto_frame.o --omf_browse .\output\proto_frame.crf --depend .\output\proto_frame.d)
-I (..\Protocol\proto_frame.h)(0x6A24C029)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (..\Protocol\proto_cmd.h)(0x6A24C029)
-I (..\Protocol\proto_crc.h)(0x6A24C028)
-I (D:\keil\ARM\ARMCC\include\stddef.h)(0x599ECD2C)
-F (..\Driver\Libraries\Source\gd32f4xx_fmc.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_fmc.o --omf_browse .\output\gd32f4xx_fmc.crf --depend .\output\gd32f4xx_fmc.d)
+F (..\Protocol\bl_crc32.c)(0x6A2417B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\bl_crc32.o --omf_browse .\output\bl_crc32.crf --depend .\output\bl_crc32.d)
+I (..\Protocol\bl_crc32.h)(0x6A2417B6)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+F (..\Protocol\bl_crc32.h)(0x6A2417B6)()
+F (..\Protocol\bl_package.h)(0x6A241C34)()
+F (..\Protocol\proto_crc.c)(0x6A24C02A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\proto_crc.o --omf_browse .\output\proto_crc.crf --depend .\output\proto_crc.d)
+I (..\Protocol\proto_crc.h)(0x6A24C02A)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+F (..\Protocol\proto_frame.c)(0x6A253802)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\proto_frame.o --omf_browse .\output\proto_frame.crf --depend .\output\proto_frame.d)
+I (..\Protocol\proto_frame.h)(0x6A25380F)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Protocol\proto_cmd.h)(0x6A24C02A)
+I (..\Protocol\proto_crc.h)(0x6A24C02A)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+F (..\Driver\Libraries\Source\gd32f4xx_fmc.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_fmc.o --omf_browse .\output\gd32f4xx_fmc.crf --depend .\output\gd32f4xx_fmc.d)
 I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_gpio.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_gpio.o --omf_browse .\output\gd32f4xx_gpio.crf --depend .\output\gd32f4xx_gpio.d)
+F (..\Driver\Libraries\Source\gd32f4xx_gpio.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_gpio.o --omf_browse .\output\gd32f4xx_gpio.crf --depend .\output\gd32f4xx_gpio.d)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_rcu.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_rcu.o --omf_browse .\output\gd32f4xx_rcu.crf --depend .\output\gd32f4xx_rcu.d)
+F (..\Driver\Libraries\Source\gd32f4xx_rcu.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_rcu.o --omf_browse .\output\gd32f4xx_rcu.crf --depend .\output\gd32f4xx_rcu.d)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_usart.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_usart.o --omf_browse .\output\gd32f4xx_usart.crf --depend .\output\gd32f4xx_usart.d)
+F (..\Driver\Libraries\Source\gd32f4xx_usart.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_usart.o --omf_browse .\output\gd32f4xx_usart.crf --depend .\output\gd32f4xx_usart.d)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_i2c.c)(0x6A24CB8A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_i2c.o --omf_browse .\output\gd32f4xx_i2c.crf --depend .\output\gd32f4xx_i2c.d)
-I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF6)
+F (..\Driver\Libraries\Source\gd32f4xx_i2c.c)(0x6A24CB8C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_i2c.o --omf_browse .\output\gd32f4xx_i2c.crf --depend .\output\gd32f4xx_i2c.d)
+I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF8)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -236,15 +225,14 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-F (..\Driver\Libraries\Source\gd32f4xx_dma.c)(0x6A24CB8A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_dma.o --omf_browse .\output\gd32f4xx_dma.crf --depend .\output\gd32f4xx_dma.d)
-I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF6)
+F (..\Driver\Libraries\Source\gd32f4xx_dma.c)(0x6A24CB8C)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\gd32f4xx_dma.o --omf_browse .\output\gd32f4xx_dma.crf --depend .\output\gd32f4xx_dma.d)
+I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF8)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -252,17 +240,16 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-F (..\Driver\OLED\oled.c)(0x6A24CB6F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\oled.o --omf_browse .\output\oled.crf --depend .\output\oled.d)
-I (..\Driver\OLED\oled.h)(0x6A24CB59)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (..\Driver\OLED\oledfont.h)(0x6A24CB59)
-I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF6)
+F (..\Driver\OLED\oled.c)(0x6A24CB70)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\oled.o --omf_browse .\output\oled.crf --depend .\output\oled.d)
+I (..\Driver\OLED\oled.h)(0x6A24CB5A)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\OLED\oledfont.h)(0x6A24CB5A)
+I (..\Driver\Libraries\Include\gd32f4xx_i2c.h)(0x6A24CBF8)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)
@@ -270,19 +257,18 @@ I (..\Driver\Libraries\Include\gd32f4xx_fmc.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_gpio.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_pmu.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_usart.h)(0x6A2138EA)
-I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF6)
-I (..\USER\inc\systick.h)(0x6A241E5C)
-F (..\Driver\OLED\oled.h)(0x6A24CB59)()
-F (..\Driver\OLED\oledfont.h)(0x6A24CB59)()
-F (..\Driver\Libraries\startup_gd32f450_470.s)(0x6A2138EA)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include--pd "__UVISION_VERSION SETA 541" --pd "GD32F470 SETA 1"--list .\list\startup_gd32f450_470.lst --xref -o .\output\startup_gd32f450_470.o --depend .\output\startup_gd32f450_470.d)
-F (..\Driver\CMSIS\GD\GD32F4xx\Source\system_gd32f4xx.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc -I D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\keil\ARM\PACK\GigaDevice\GD32F4xx_DFP\3.0.3_bak_0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\system_gd32f4xx.o --omf_browse .\output\system_gd32f4xx.crf --depend .\output\system_gd32f4xx.d)
+I (..\Driver\Libraries\Include\gd32f4xx_dma.h)(0x6A24CBF8)
+I (..\USER\inc\systick.h)(0x6A241E5E)
+F (..\Driver\OLED\oled.h)(0x6A24CB5A)()
+F (..\Driver\OLED\oledfont.h)(0x6A24CB5A)()
+F (..\Driver\Libraries\startup_gd32f450_470.s)(0x6A2138EA)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include--pd "__UVISION_VERSION SETA 541" --pd "GD32F470 SETA 1"--list .\list\startup_gd32f450_470.lst --xref -o .\output\startup_gd32f450_470.o --depend .\output\startup_gd32f450_470.d)
+F (..\Driver\CMSIS\GD\GD32F4xx\Source\system_gd32f4xx.c)(0x6A2138EA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Function\Parameter -I ..\Function\BootLoader -I ..\Protocol -I ..\Driver\Libraries\Include -I ..\Driver\CMSIS\GD\GD32F4xx\Include -I ..\Driver\CMSIS\CMSIS -I ..\Driver\BSP -I ..\Driver\USART -I ..\Driver\OLED -I ..\USER\inc-ID:\software\Keil_v5\Packs\GigaDevice\GD32F4xx_DFP\3.0.3\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F470 -DUSE_STDPERIPH_DRIVER -DGD32F470-o .\output\system_gd32f4xx.o --omf_browse .\output\system_gd32f4xx.crf --depend .\output\system_gd32f4xx.d)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x6A2138EA)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h)(0x626F4ADE)
-I (D:\keil\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h)(0x626F4ADE)
-I (D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h)(0x626F4ADE)
+I (..\Driver\CMSIS\CMSIS\core_cm4.h)(0x6A2138EA)
+I (D:\software\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (..\Driver\CMSIS\CMSIS\core_cmInstr.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cmFunc.h)(0x6A2138EA)
+I (..\Driver\CMSIS\CMSIS\core_cm4_simd.h)(0x6A2138EA)
 I (..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x6A2138EA)
 I (..\USER\inc\gd32f4xx_libopt.h)(0x6A2138EA)
 I (..\Driver\Libraries\Include\gd32f4xx_rcu.h)(0x6A2138EA)

@@ -1,12 +1,11 @@
 .\output\gd32f4xx_gpio.o: ..\Driver\Libraries\Source\gd32f4xx_gpio.c
 .\output\gd32f4xx_gpio.o: ..\Driver\Libraries\Include\gd32f4xx_gpio.h
 .\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
-.\output\gd32f4xx_gpio.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h
+.\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\CMSIS\core_cm4.h
+.\output\gd32f4xx_gpio.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\CMSIS\core_cmInstr.h
+.\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\CMSIS\core_cmFunc.h
+.\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\CMSIS\core_cm4_simd.h
 .\output\gd32f4xx_gpio.o: ..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h
 .\output\gd32f4xx_gpio.o: ..\USER\inc\gd32f4xx_libopt.h
 .\output\gd32f4xx_gpio.o: ..\Driver\Libraries\Include\gd32f4xx_rcu.h

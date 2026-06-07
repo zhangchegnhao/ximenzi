@@ -1,11 +1,3 @@
-/* Licence
-* Company: MCUSTUDIO
-* Auther: Ahypnis.
-* Version: V0.10
-* Time: 2025/06/05
-* Note:
-*/
-
 #include "mcu_cimc_gd32f470vet6.h"
 #include "sys_report.h"
 

@@ -1,11 +1,10 @@
 .\output\systick.o: ..\USER\src\systick.c
 .\output\systick.o: ..\Driver\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h
-.\output\systick.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm4.h
-.\output\systick.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
-.\output\systick.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
-.\output\systick.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
-.\output\systick.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
-.\output\systick.o: D:\keil\ARM\PACK\ARM\CMSIS\5.9.0\CMSIS\Core\Include\mpu_armv7.h
+.\output\systick.o: ..\Driver\CMSIS\CMSIS\core_cm4.h
+.\output\systick.o: D:\software\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\systick.o: ..\Driver\CMSIS\CMSIS\core_cmInstr.h
+.\output\systick.o: ..\Driver\CMSIS\CMSIS\core_cmFunc.h
+.\output\systick.o: ..\Driver\CMSIS\CMSIS\core_cm4_simd.h
 .\output\systick.o: ..\Driver\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h
 .\output\systick.o: ..\USER\inc\gd32f4xx_libopt.h
 .\output\systick.o: ..\Driver\Libraries\Include\gd32f4xx_rcu.h
